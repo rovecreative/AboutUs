@@ -18,7 +18,7 @@ Website company profile **Rove Creative** — rumah bagi ide-ide kreatif.
 1. Hero — *Create Your Story Now.*
 2. Tentang Kami — Rumah bagi ide-ide kreatif
 3. Filosofi — Capture, Create, Empower
-4. Layanan — Content Creation, Cinematography, Editing, Education, Digital Product
+4. Layanan — Production (Capture), Cinema & Post (Create), Academy (Empower)
 5. Galeri di balik layar
 6. Kontak — formulir brief proyek
 
