@@ -2,7 +2,10 @@
    KONTEN WEBSITE ROVE CREATIVE
    ---------------------------------------------------------------------
    Semua isi yang sering berubah ada di file ini: nomor WhatsApp, link
-   media sosial, video portofolio, klien, testimoni, harga, produk, FAQ.
+   media sosial, video portofolio, paket Production, program Academy,
+   klien, testimoni, dan FAQ. Dipakai oleh ketiga halaman:
+   Beranda (index.html), Production (production.html), Academy (academy.html).
+
    Ubah teks di antara tanda kutip "..." lalu klik "Commit changes".
    Website otomatis diperbarui sekitar 1–2 menit kemudian.
 
@@ -31,18 +34,18 @@ window.ROVE = {
   tiktok: "https://www.tiktok.com/@rovecreativee_",
   youtube: "",                        // opsional: link channel YouTube
 
-  /* 2. KALIMAT PENGUAT DI BAWAH TOMBOL WHATSAPP (opsional) ------------- */
+  /* 2. KALIMAT PENGUAT DI BAWAH TOMBOL WHATSAPP BERANDA (opsional) ----- */
   // Isi hanya kalau memang benar, contoh: "Konsultasi pertama gratis."
   catatanTombol: "",
 
-  /* 3. SHOWREEL ------------------------------------------------------- */
+  /* 3. SHOWREEL (Beranda) --------------------------------------------- */
   // Video 60–90 detik berisi cuplikan karya terbaik.
-  // Kalau diisi, tombol "Tonton showreel" muncul di layar pembuka website.
+  // Kalau diisi, tombol "Tonton showreel" muncul di layar pembuka.
   showreel: "",
 
-  /* 4. PORTOFOLIO VIDEO ------------------------------------------------ */
+  /* 4. PORTOFOLIO VIDEO (Beranda) ------------------------------------- */
   // Item pertama tampil paling besar, jadi taruh karya terbaik di atas.
-  // kategori : "Production", "Cinema & Post", atau "Academy"
+  // kategori : "Production" atau "Academy"
   // video    : link YouTube / YouTube Shorts / Vimeo / Google Drive /
   //            Instagram Reels / TikTok / file .mp4 di folder assets.
   //            Kosongkan kalau belum ada: kartu tampil sebagai foto biasa.
@@ -52,7 +55,7 @@ window.ROVE = {
   portofolio: [
     {
       judul: "Di balik layar bersama tim",
-      kategori: "Cinema & Post",
+      kategori: "Production",
       video: "",
       gambar: "assets/cine3.jpg",
       klien: "",
@@ -60,13 +63,13 @@ window.ROVE = {
       deskripsi: ""
     },
     {
-      judul: "Color grading & editing",
-      kategori: "Cinema & Post",
+      judul: "Color grading",
+      kategori: "Production",
       video: "",
       gambar: "assets/edit.jpg",
       klien: "",
       tahun: "",
-      deskripsi: "Mengolah warna dan ritme supaya footage terasa sinematik."
+      deskripsi: "Mengolah warna supaya footage terasa sinematik."
     },
     {
       judul: "Konten Reels & TikTok",
@@ -106,7 +109,79 @@ window.ROVE = {
     }
   ],
 
-  /* 5. BUKTI: ANGKA, KLIEN, TESTIMONI --------------------------------- */
+  /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
+  // sorot: true  → paket tampil menonjol (kartu hitam).
+  // harga        → contoh "Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek".
+  paket: [
+    {
+      nama: "Standard",
+      ringkas: "Syuting saja",
+      deskripsi: "Untuk kamu yang butuh hasil syuting yang rapi dan sudah punya editor sendiri.",
+      poin: [
+        "Syuting dengan kamera, lighting, dan audio yang tertata",
+        "Untuk podcast, event, company profile, video komersial, atau konten media sosial",
+        "File hasil syuting diserahkan ke kamu"
+      ],
+      harga: "",
+      tombol: "Pilih paket Standard",
+      sorot: false
+    },
+    {
+      nama: "Premium",
+      ringkas: "Syuting + color grading",
+      deskripsi: "Untuk kamu yang ingin footage dengan warna yang terasa sinematik.",
+      poin: [
+        "Semua yang ada di paket Standard",
+        "Color grading: warna footage diolah supaya terasa sinematik",
+        "File hasil color grading diserahkan ke kamu"
+      ],
+      harga: "",
+      tombol: "Pilih paket Premium",
+      sorot: true
+    }
+  ],
+
+  /* 6. CONTOH COLOR GRADING (halaman Production, opsional) ------------- */
+  // Dua gambar dari frame yang sama: sebelum dan sesudah di-grade.
+  // Kalau keduanya diisi, muncul slider "geser untuk membandingkan".
+  gradingSebelum: "",
+  gradingSesudah: "",
+
+  /* 7. PROGRAM ACADEMY (halaman Academy) ------------------------------- */
+  // Item pertama tampil sebagai sorotan (kartu kuning).
+  // link   : halaman pendaftaran/pembelian. Kalau kosong, tombol diarahkan ke WhatsApp.
+  // gambar, poin, harga : opsional.
+  academy: [
+    {
+      judul: "Workshop",
+      deskripsi: "Belajar langsung bersama tim Rove: menemukan ide, menulis hook, syuting dengan HP, sampai membangun “tim AI” yang membantu riset, naskah, dan perencanaan konten.",
+      gambar: "",
+      poin: ["Untuk individu, UMKM, dan tim perusahaan", "Materi konten dan AI untuk bisnis"],
+      harga: "",
+      link: "",
+      tombol: "Tanya jadwal workshop"
+    },
+    {
+      judul: "Webinar",
+      deskripsi: "Sesi online untuk belajar bikin konten dari mana saja, seperti webinar Siap Ngonten.",
+      gambar: "assets/edu.jpg",
+      poin: [],
+      harga: "",
+      link: "",
+      tombol: "Tanya jadwal webinar"
+    },
+    {
+      judul: "Buku Digital",
+      deskripsi: "E-book “Siap Ngonten dari Nol” dan “100 Template Hook Konten Video” untuk mulai bikin konten hari ini.",
+      gambar: "assets/product.jpg",
+      poin: [],
+      harga: "",
+      link: "",
+      tombol: "Dapatkan bukunya"
+    }
+  ],
+
+  /* 8. BUKTI: ANGKA, KLIEN, TESTIMONI (Beranda) ------------------------ */
   // Pakai data asli saja. Bagian yang kosong tidak ditampilkan.
   angka: [
     // { nilai: "120+", label: "Video diproduksi" },
@@ -119,55 +194,11 @@ window.ROVE = {
     // { kutipan: "Tulis ucapan klien di sini.", nama: "Nama Klien", peran: "Jabatan, Perusahaan" },
   ],
 
-  /* 6. CONTOH COLOR GRADING (opsional) -------------------------------- */
-  // Dua gambar dari frame yang sama: sebelum dan sesudah di-grade.
-  // Kalau keduanya diisi, muncul slider "geser untuk membandingkan".
-  gradingSebelum: "",
-  gradingSesudah: "",
-
-  /* 7. HARGA MULAI (opsional) ----------------------------------------- */
-  // Contoh: "Rp 3.500.000". Kalau kosong, tampil "Harga menyesuaikan kebutuhan proyek".
-  harga: {
-    production: "",
-    cinema: "",
-    academy: ""
-  },
-
-  /* 8. ACADEMY & PRODUK ----------------------------------------------- */
-  // Item pertama tampil sebagai sorotan (kartu kuning).
-  // link   : halaman pendaftaran/pembelian. Kalau kosong, tombol diarahkan ke WhatsApp.
-  // gambar : opsional.
-  // poin   : opsional, daftar singkat yang tampil sebagai butir.
-  academy: [
-    {
-      judul: "Workshop AI untuk bisnis",
-      deskripsi: "Belajar menyusun “tim AI” yang membantu riset, menulis naskah dan caption, membalas pelanggan, sampai merencanakan konten sebulan. Bisa untuk tim perusahaan maupun komunitas.",
-      gambar: "",
-      poin: ["Asisten riset", "Penulis naskah & caption", "Admin balas pelanggan", "Perencana konten"],
-      link: "",
-      tombol: "Tanya jadwal workshop"
-    },
-    {
-      judul: "Pelatihan & mentoring konten",
-      deskripsi: "Kelas praktis untuk individu, UMKM, dan tim marketing: menemukan ide, menulis hook, syuting dengan HP, sampai editing.",
-      gambar: "",
-      link: "",
-      tombol: "Tanya jadwal kelas"
-    },
-    {
-      judul: "E-book & template konten",
-      deskripsi: "“Siap Ngonten dari Nol” dan “100 Template Hook Konten Video” untuk kamu yang ingin mulai bikin konten hari ini.",
-      gambar: "assets/product.jpg",
-      link: "",
-      tombol: "Dapatkan produknya"
-    }
-  ],
-
-  /* 9. FAQ -------------------------------------------------------------- */
+  /* 9. FAQ (Beranda) ---------------------------------------------------- */
   faq: [
     {
       tanya: "Berapa biaya produksi video di Rove Creative?",
-      jawab: "Biaya menyesuaikan jenis video, durasi, jumlah lokasi, dan kebutuhan kru. Kirim brief singkat lewat WhatsApp, nanti kami kirimkan penawaran yang sesuai kebutuhanmu."
+      jawab: "Biaya menyesuaikan paket, durasi, jumlah lokasi, dan kebutuhan kru. Kirim brief singkat lewat WhatsApp, nanti kami kirimkan penawaran yang sesuai kebutuhanmu."
     },
     {
       tanya: "Apakah bisa syuting di luar Jakarta?",
@@ -175,15 +206,7 @@ window.ROVE = {
     },
     {
       tanya: "Berapa lama proses pengerjaannya?",
-      jawab: "Tergantung skala proyek. Jadwal syuting dan tanggal file final disepakati di awal, sebelum produksi dimulai."
-    },
-    {
-      tanya: "Saya sudah punya footage. Bisa hanya editing atau color grading?",
-      jawab: "Bisa. Lini Cinema & Post mengerjakan editing, color grading, motion graphic, dan sound design untuk footage yang sudah kamu punya."
-    },
-    {
-      tanya: "Workshop AI-nya cocok untuk siapa?",
-      jawab: "Untuk pemilik usaha, tim marketing, dan kreator yang ingin bekerja lebih cepat dengan bantuan AI, misalnya untuk riset, menulis naskah, membalas pelanggan, dan merencanakan konten."
+      jawab: "Tergantung skala proyek. Jadwal syuting dan tanggal penyerahan file disepakati di awal, sebelum produksi dimulai."
     },
     {
       tanya: "Bagaimana cara mulai kerja sama?",

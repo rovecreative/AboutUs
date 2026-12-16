@@ -1,8 +1,12 @@
 # Panduan mengisi website Rove Creative
 
-Semua isi yang sering berubah (nomor WhatsApp, video portofolio, klien, testimoni, harga, produk, FAQ) ada di satu file: **`konten.js`**. Kamu tidak perlu menyentuh kode website.
+Semua isi yang sering berubah (nomor WhatsApp, video portofolio, paket Production, program Academy, klien, testimoni, FAQ) ada di satu file: **`konten.js`**. File ini dipakai oleh ketiga halaman website, jadi kamu tidak perlu menyentuh kode.
 
-Website: https://rovecreative.id
+| Halaman | Alamat | File |
+|---|---|---|
+| Beranda | https://rovecreative.id | `index.html` |
+| Production | https://rovecreative.id/production | `production.html` |
+| Academy | https://rovecreative.id/academy | `academy.html` |
 
 ---
 
@@ -24,18 +28,18 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 
 | No | Materi | Tampil di | Catatan |
 |---|---|---|---|
-| 1 | **Showreel 60–90 detik** | Tombol "Tonton showreel" di layar pembuka dan portofolio | Upload ke YouTube (boleh *Unlisted*), isi di `showreel` |
-| 2 | **6–9 video portofolio terbaik** | Bagian Portofolio | Minimal 2 per lini: Production, Cinema & Post, Academy. Taruh yang terbaik paling atas, karena item pertama tampil paling besar |
+| 1 | **Showreel 60–90 detik** | Tombol "Tonton showreel" di Beranda | Upload ke YouTube (boleh *Unlisted*), isi di `showreel` |
+| 2 | **6–9 video portofolio terbaik** | Portofolio di Beranda | Kategori Production atau Academy. Taruh yang terbaik paling atas, karena item pertama tampil paling besar |
 | 3 | Thumbnail tiap video | Kartu portofolio | 1280×720 px, JPG, di bawah 300 KB. Boleh dikosongkan untuk video YouTube (diambil otomatis) |
 | 4 | Nama klien & tahun proyek | Kartu portofolio | Hanya kalau klien mengizinkan |
-| 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
-| 6 | Logo klien | Strip "Dipercaya oleh" di bawah layar pembuka | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
-| 7 | Angka nyata | Bagian Tentang | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
-| 8 | Harga mulai per lini (opsional) | Bagian Layanan | Contoh `"Rp 3.500.000"` |
-| 9 | Link pendaftaran/pembelian | Bagian Academy | E-book, template, workshop. Kalau kosong, tombol diarahkan ke WhatsApp |
-| 10 | 1 pasang frame sebelum & sesudah color grading | Slider "Lihat bedanya color grading" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
+| 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" di Beranda | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
+| 6 | Logo klien | Strip "Dipercaya oleh" di Beranda | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
+| 7 | Angka nyata | Bagian Tentang di Beranda | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
+| 8 | Harga paket Standard & Premium (opsional) | Halaman Production | Isi di `paket` → `harga`, contoh `"Mulai Rp 3.500.000"` |
+| 9 | 1 pasang frame sebelum & sesudah color grading | Halaman Production, slider "Lihat bedanya color grading" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
+| 10 | Link pendaftaran/pembelian | Halaman Academy | Workshop, webinar, buku digital. Kalau kosong, tombol diarahkan ke WhatsApp |
 | 11 | Email bisnis, channel YouTube (opsional) | Footer | |
-| 12 | Kalimat penguat tombol (opsional) | Di bawah tombol WhatsApp utama | Contoh `"Konsultasi pertama gratis."`, isi hanya kalau memang benar |
+| 12 | Kalimat penguat tombol (opsional) | Di bawah tombol WhatsApp utama Beranda | Contoh `"Konsultasi pertama gratis."`, isi hanya kalau memang benar |
 
 ---
 
@@ -69,11 +73,37 @@ Video yang diklik diputar di jendela pemutar di halaman yang sama. Di bawah pemu
 },
 ```
 
-Kategori harus salah satu dari: `"Production"`, `"Cinema & Post"`, `"Academy"` (penulisan harus sama persis supaya filter berfungsi).
+Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus sama persis supaya filter berfungsi).
 
 ---
 
-## 5. Cara upload gambar, logo, atau video kecil
+## 5. Paket Production dan program Academy
+
+**Paket** (halaman Production) ada di bagian `paket` di `konten.js`. Setiap paket punya:
+
+```js
+{
+  nama: "Premium",
+  ringkas: "Syuting + color grading",
+  deskripsi: "Untuk kamu yang ingin footage dengan warna yang terasa sinematik.",
+  poin: [
+    "Semua yang ada di paket Standard",
+    "Color grading: warna footage diolah supaya terasa sinematik",
+    "File hasil color grading diserahkan ke kamu"
+  ],
+  harga: "",                 // contoh "Mulai Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek"
+  tombol: "Pilih paket Premium",
+  sorot: true                // true = kartu hitam yang menonjol
+},
+```
+
+Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (syuting + color grading). Bisa info jadwal dan harganya?"*
+
+**Program Academy** (halaman Academy) ada di bagian `academy`: Workshop, Webinar, dan Buku Digital. Item pertama tampil sebagai kartu kuning. Isi `link` dengan halaman pendaftaran atau pembelian; kalau kosong, tombolnya membuka WhatsApp.
+
+---
+
+## 6. Cara upload gambar, logo, atau video kecil
 
 1. Di GitHub, buka folder **`assets`**
 2. Klik **Add file → Upload files**, lalu seret filenya
@@ -85,7 +115,7 @@ Untuk merapikan, kamu boleh membuat subfolder dengan mengetik `portofolio/` atau
 
 ---
 
-## 6. Nomor WhatsApp
+## 7. Nomor WhatsApp
 
 Ada di bagian paling atas `konten.js`:
 
@@ -95,16 +125,16 @@ whatsappTampil: "0851-1135-6135",   // yang terlihat di website
 pesanWhatsapp: "Halo Rove Creative! Saya mau diskusi proyek.",
 ```
 
-Semua tombol WhatsApp, formulir brief, dan tombol mengambang di pojok kanan bawah otomatis memakai nomor ini.
+Semua tombol WhatsApp di ketiga halaman, formulir brief, dan tombol mengambang di pojok kanan bawah otomatis memakai nomor ini.
 
-Formulir **Brief singkat** menyusun pesan seperti ini, lalu membuka WhatsApp. Calon klien tinggal menekan kirim:
+Formulir **Brief singkat** di Beranda menyusun pesan seperti ini, lalu membuka WhatsApp. Calon klien tinggal menekan kirim:
 
 ```
 Halo Rove Creative! Saya mau diskusi proyek.
 
 *Nama:* Sinta
 *Brand/usaha:* Kopi Senja
-*Layanan:* Production, Cinema & Post
+*Layanan:* Production Premium
 *Jenis proyek:* Podcast
 *Perkiraan budget:* Rp 5–15 juta
 *Target tanggal:* 20 Januari 2027
@@ -117,21 +147,27 @@ Podcast 4 episode untuk YouTube.
 
 ---
 
-## 7. Mengubah teks lain
+## 8. Mengubah teks lain
 
-Teks yang jarang berubah (deskripsi layanan, cara kerja, tentang kami) ada di `index.html`. Buka file itu di GitHub, tekan **Ctrl+F** untuk mencari kalimatnya, ubah, lalu **Commit changes**.
+Teks yang jarang berubah ada di file halamannya masing-masing:
+
+- Beranda (layar pembuka, tentang kami): `index.html`
+- Production (judul halaman, cara kerja sama): `production.html`
+- Academy (judul halaman): `academy.html`
+
+Buka filenya di GitHub, tekan **Ctrl+F** untuk mencari kalimatnya, ubah, lalu **Commit changes**. Desain (warna, ukuran huruf) ada di `assets/site.css`, sebaiknya tidak diubah kalau tidak perlu.
 
 ---
 
-## 8. Sebelum website dipromosikan
+## 9. Sebelum website dipromosikan
 
-- Cek ulang FAQ, isi layanan, dan "Cocok untuk". Semuanya masih draf awal, sesuaikan dengan cara kerja Rove yang sebenarnya.
+- Cek ulang FAQ, isi paket, dan program Academy. Semuanya masih draf awal, sesuaikan dengan cara kerja Rove yang sebenarnya.
 - Tampilkan karya dan logo klien hanya yang sudah diizinkan.
 - Foto portofolio yang sekarang adalah foto dari profil perusahaan. Ganti dengan thumbnail video asli begitu link videonya siap.
 
 ---
 
-## 9. Kalau website berantakan setelah edit
+## 10. Kalau website berantakan setelah edit
 
 Hampir selalu karena salah ketik di `konten.js`. Yang paling sering:
 
@@ -141,11 +177,11 @@ Hampir selalu karena salah ketik di `konten.js`. Yang paling sering:
 
 Cara cepat memperbaiki: buka `konten.js` di GitHub → klik **History** → buka perubahan terakhir untuk melihat apa yang berubah, lalu perbaiki atau kembalikan.
 
-Selama `konten.js` error, bagian utama website (layanan, cara kerja, tentang, kontak, tombol WhatsApp) tetap tampil. Yang tersembunyi hanya portofolio, Academy, dan FAQ, sampai filenya diperbaiki.
+Selama `konten.js` error, bagian utama website (layar pembuka, tentang, cara kerja, kontak, tombol WhatsApp) tetap tampil. Portofolio dan FAQ disembunyikan, sedangkan kartu paket dan program Academy diganti ajakan bertanya lewat WhatsApp, sampai filenya diperbaiki.
 
 ---
 
-## 10. Domain rovecreative.id
+## 11. Domain rovecreative.id
 
 - Nama domain disimpan di file **`CNAME`** (isinya hanya `rovecreative.id`). Jangan dihapus, karena tanpa file ini website kembali ke alamat lama.
 - Pengaturan DNS ada di panel registrar tempat domain dibeli:
@@ -159,5 +195,5 @@ Selama `konten.js` error, bagian utama website (layanan, cara kerja, tentang, ko
 | CNAME | www | rovecreative.github.io |
 | TXT | `_github-pages-challenge-rovecreative` | kode verifikasi dari GitHub (biarkan tetap ada) |
 
-- **Perpanjang domain setiap tahun.** Kalau domain kedaluwarsa, website tidak bisa dibuka dan nama domain bisa dibeli orang lain. Aktifkan perpanjangan otomatis di registrar kalau tersedia.
-- Kalau suatu saat pindah ke domain lain: ganti isi `CNAME`, lalu di `index.html` ganti semua `https://rovecreative.id/` (ada di bagian atas file dan di bagian data untuk mesin pencari), juga di `robots.txt` dan `sitemap.xml`.
+- **Perpanjang domain tepat waktu.** Kalau domain kedaluwarsa, website tidak bisa dibuka dan nama domain bisa dibeli orang lain. Aktifkan perpanjangan otomatis di registrar kalau tersedia.
+- Kalau suatu saat pindah ke domain lain: ganti isi `CNAME`, lalu ganti semua `https://rovecreative.id/` di bagian atas `index.html`, `production.html`, dan `academy.html`, di `assets/site.js` (data untuk mesin pencari), juga di `robots.txt` dan `sitemap.xml`.

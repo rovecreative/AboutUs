@@ -5,30 +5,31 @@ Website company profile **Rove Creative**, production house & studio kreatif di 
 
 🌐 Live: https://rovecreative.id (alamat lama rovecreative.github.io/AboutUs otomatis dialihkan ke sini)
 
-## Struktur
+## Halaman
+
+| Halaman | Alamat | Isi |
+|---|---|---|
+| Beranda | https://rovecreative.id | Filosofi *Capture. Create. Empower.*, *Create Your Story Now.*, pintu masuk ke Production dan Academy, portofolio, tentang Rove, FAQ, brief WhatsApp |
+| Production | https://rovecreative.id/production | Paket Standard (syuting) dan Premium (syuting + color grading), cara kerja sama |
+| Academy | https://rovecreative.id/academy | Workshop, webinar, dan buku digital |
+
+Detail paket dan program hanya tampil di halamannya masing-masing.
+
+## Struktur file
 
 | File | Isi |
 |---|---|
-| `konten.js` | **Isi website yang bisa kamu ubah sendiri**: WhatsApp, showreel, video portofolio, klien, testimoni, harga, Academy, FAQ |
+| `konten.js` | **Isi website yang bisa kamu ubah sendiri**: WhatsApp, showreel, portofolio, paket Production, program Academy, klien, testimoni, FAQ |
 | `PANDUAN.md` | Cara mengisi `konten.js` + daftar materi yang perlu disiapkan |
-| `index.html` | Desain dan teks tetap website (HTML, CSS, JavaScript) |
+| `index.html` | Halaman Beranda |
+| `production.html` | Halaman Production |
+| `academy.html` | Halaman Academy |
+| `assets/site.css` | Desain (warna, huruf, tata letak) untuk semua halaman |
+| `assets/site.js` | Kode yang menampilkan isi `konten.js` di semua halaman |
 | `assets/` | Logo, foto, ikon, dan gambar untuk dibagikan di media sosial |
 | `.nojekyll` | Agar GitHub Pages menyajikan file apa adanya |
 | `CNAME` | Nama domain website (`rovecreative.id`) untuk GitHub Pages |
 | `404.html` | Halaman yang tampil kalau alamat yang dibuka tidak ada |
 | `robots.txt`, `sitemap.xml` | Petunjuk untuk mesin pencari seperti Google |
-
-## Bagian website
-
-1. Layar pembuka *Create Your Story Now.* + tombol WhatsApp (dan tombol showreel kalau diisi)
-2. Strip klien (tampil kalau diisi)
-3. Portofolio video dengan filter kategori dan pemutar di halaman
-4. Layanan: Production (Capture), Cinema & Post (Create), Academy (Empower)
-5. Cara kerja sama (5 langkah)
-6. Tentang Rove + angka (tampil kalau diisi)
-7. Rove Academy & workshop AI
-8. Testimoni (tampil kalau diisi)
-9. FAQ
-10. Brief singkat yang langsung terkirim ke WhatsApp 0851-1135-6135
 
 Panduan lengkap: [PANDUAN.md](PANDUAN.md)
