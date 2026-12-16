@@ -194,10 +194,6 @@ button.work-in:hover img,a.work-in:hover img{transform:scale(1.04)}
 .tab[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .tab[aria-selected=true] .it{color:var(--y)}
 .tab[aria-selected=true] small{color:var(--mute-d)}
-.unsure{margin-top:14px;padding:22px 20px;border-radius:var(--r2);background:#F4F4F6}
-.unsure b{display:block;font-size:16px;margin-bottom:4px}
-.unsure p{font-size:14px;color:var(--mute);margin-bottom:16px}
-.unsure .btn{min-height:46px;font-size:14px}
 .panel{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:var(--k);color:#fff;border-radius:var(--r3);overflow:hidden;min-height:100%}
 .panel .pic{position:relative;min-height:380px;background:var(--s2)}
 .panel .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -291,9 +287,6 @@ button.work-in:hover img,a.work-in:hover img{transform:scale(1.04)}
 .close{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(40px,6vw,88px);align-items:center}
 .close h2{font-size:clamp(46px,6.6vw,92px);font-weight:800;letter-spacing:-.04em;line-height:.97}
 .close h2 .it{font-weight:600}
-.close .lead{margin-top:22px;max-width:470px}
-.direct{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:32px}
-.direct p{font-weight:500}
 .brief{display:grid;gap:16px;padding:clamp(24px,3vw,36px);border-radius:var(--r3);background:var(--k);color:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
 .brief h3{font-size:24px}
 .brief label,.brief legend{display:grid;gap:6px;font-size:14px;font-weight:500;color:rgba(255,255,255,.84)}
@@ -374,7 +367,6 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
 @media (max-width:960px){
   .head,.svc,.about,.faq,.close,.grade{grid-template-columns:minmax(0,1fr)}
   .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .unsure{display:none}
   .aca{grid-template-columns:minmax(0,1fr)}
   .aca-card.feat{grid-row:auto}
   .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -414,7 +406,7 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   .nav .btn{display:none}
   .fgrid{grid-template-columns:minmax(0,1fr)}
   .btn{white-space:normal;text-align:center}
-  .cta-row .btn,.direct .btn,.steps-cta .btn,.acts .btn{width:100%}
+  .cta-row .btn,.steps-cta .btn,.acts .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -478,7 +470,6 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   <div class="wrap">
     <div class="head">
       <h2>Portofolio</h2>
-      <p class="mute">Pilih kategori, lalu klik video untuk menonton langsung di halaman ini.</p>
     </div>
     <div class="tools">
       <div class="filters" id="filters" role="group" aria-label="Filter portofolio"></div>
@@ -501,11 +492,6 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
           <button class="tab" role="tab" type="button" id="t-production" data-id="production" aria-controls="p-production" aria-selected="true"><span class="it">Capture.</span><b>Production</b><small>Podcast, event, company profile, konten media sosial</small></button>
           <button class="tab" role="tab" type="button" id="t-cinema" data-id="cinema" aria-controls="p-cinema" aria-selected="false" tabindex="-1"><span class="it">Create.</span><b>Cinema &amp; Post</b><small>Short movie, color grading, editing, sound design</small></button>
           <button class="tab" role="tab" type="button" id="t-academy" data-id="academy" aria-controls="p-academy" aria-selected="false" tabindex="-1"><span class="it">Empower.</span><b>Academy</b><small>Pelatihan konten, workshop AI, produk digital</small></button>
-        </div>
-        <div class="unsure">
-          <b>Belum yakin butuh yang mana?</b>
-          <p>Ceritakan tujuanmu, kami bantu pilihkan kombinasi yang pas.</p>
-          <a class="btn btn-k" href="https://wa.me/6285111356135" data-wa="Halo Rove Creative! Saya belum yakin butuh layanan yang mana. Boleh dibantu?"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Konsultasi via WhatsApp</a>
         </div>
       </div>
 
@@ -644,11 +630,6 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   <div class="wrap close">
     <div>
       <h2>Create Your Story <span class="it">Now.</span></h2>
-      <p class="lead">Ceritakan proyekmu dalam satu menit. Brief langsung terbuka di WhatsApp kami, tinggal tekan kirim.</p>
-      <div class="direct">
-        <p>Lebih suka ngobrol langsung?</p>
-        <a class="btn btn-k" href="https://wa.me/6285111356135" data-wa><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Chat <span data-phone>0851-1135-6135</span></a>
-      </div>
     </div>
     <form class="brief" id="brief" novalidate>
       <h3>Brief singkat</h3>
