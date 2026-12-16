@@ -177,7 +177,7 @@ button.work-in:hover img,a.work-in:hover img{transform:scale(1.04)}
 .team img{width:100%;aspect-ratio:2.4/1;object-fit:cover;object-position:50% 30%;border-radius:var(--r3)}
 .team figcaption{position:absolute;left:20px;bottom:18px;padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.62);color:#fff;font-size:14px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 72px;align-items:start}
-.about .lead{margin-top:20px;color:#3A3A42}
+.about .lead{color:#3A3A42}
 .why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
 .why li{display:grid;gap:8px;align-content:start}
 .why li::before{content:"";width:26px;height:26px;margin-bottom:6px;background:var(--ink);-webkit-mask:var(--lens) center/contain no-repeat;mask:var(--lens) center/contain no-repeat}
@@ -222,6 +222,7 @@ button.work-in:hover img,a.work-in:hover img{transform:scale(1.04)}
 /* faq */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 72px;align-items:start}
 .faq-side p{margin:16px 0 24px}
+.faq-side .btn{margin-top:24px}
 .qa details{border-bottom:1px solid var(--ll)}
 .qa details:first-child{border-top:1px solid var(--ll)}
 .qa summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18px;font-weight:600;letter-spacing:-.01em;cursor:pointer;list-style:none}
