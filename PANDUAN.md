@@ -105,7 +105,7 @@ Halo Rove Creative! Saya mau diskusi proyek.
 *Nama:* Sinta
 *Brand/usaha:* Kopi Senja
 *Layanan:* Production, Cinema & Post
-*Jenis proyek:* Podcast / video talk
+*Jenis proyek:* Podcast
 *Perkiraan budget:* Rp 5–15 juta
 *Target tanggal:* 20 Januari 2027
 
