@@ -3,7 +3,7 @@
 Website company profile **Rove Creative**, production house & studio kreatif di Jakarta.
 **Capture. Create. Empower.**
 
-🌐 Live: https://rovecreative.github.io/AboutUs/
+🌐 Live: https://rovecreative.id (alamat lama rovecreative.github.io/AboutUs otomatis dialihkan ke sini)
 
 ## Struktur
 
@@ -14,6 +14,9 @@ Website company profile **Rove Creative**, production house & studio kreatif di 
 | `index.html` | Desain dan teks tetap website (HTML, CSS, JavaScript) |
 | `assets/` | Logo, foto, ikon, dan gambar untuk dibagikan di media sosial |
 | `.nojekyll` | Agar GitHub Pages menyajikan file apa adanya |
+| `CNAME` | Nama domain website (`rovecreative.id`) untuk GitHub Pages |
+| `404.html` | Halaman yang tampil kalau alamat yang dibuka tidak ada |
+| `robots.txt`, `sitemap.xml` | Petunjuk untuk mesin pencari seperti Google |
 
 ## Bagian website
 
