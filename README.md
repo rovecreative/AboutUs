@@ -1,6 +1,6 @@
 # Rove Creative
 
-Website company profile **Rove Creative** — rumah bagi ide-ide kreatif.
+Website company profile **Rove Creative**, production house & studio kreatif di Jakarta.
 **Capture. Create. Empower.**
 
 🌐 Live: https://rovecreative.github.io/AboutUs/
@@ -9,21 +9,23 @@ Website company profile **Rove Creative** — rumah bagi ide-ide kreatif.
 
 | File | Isi |
 |---|---|
-| `index.html` | Seluruh kode website (HTML, CSS, JavaScript) |
-| `assets/` | Logo dan foto |
+| `konten.js` | **Isi website yang bisa kamu ubah sendiri**: WhatsApp, showreel, video portofolio, klien, testimoni, harga, Academy, FAQ |
+| `PANDUAN.md` | Cara mengisi `konten.js` + daftar materi yang perlu disiapkan |
+| `index.html` | Desain dan teks tetap website (HTML, CSS, JavaScript) |
+| `assets/` | Logo, foto, ikon, dan gambar untuk dibagikan di media sosial |
 | `.nojekyll` | Agar GitHub Pages menyajikan file apa adanya |
 
 ## Bagian website
 
-1. Hero — *Create Your Story Now.*
-2. Tentang Kami — Rumah bagi ide-ide kreatif
-3. Filosofi — Capture, Create, Empower
-4. Layanan — Production (Capture), Cinema & Post (Create), Academy (Empower)
-5. Galeri di balik layar
-6. Kontak — formulir brief proyek
+1. Layar pembuka *Create Your Story Now.* + tombol WhatsApp (dan tombol showreel kalau diisi)
+2. Strip klien (tampil kalau diisi)
+3. Portofolio video dengan filter kategori dan pemutar di halaman
+4. Layanan: Production (Capture), Cinema & Post (Create), Academy (Empower)
+5. Cara kerja sama (5 langkah)
+6. Tentang Rove + angka (tampil kalau diisi)
+7. Rove Academy & workshop AI
+8. Testimoni (tampil kalau diisi)
+9. FAQ
+10. Brief singkat yang langsung terkirim ke WhatsApp 0851-1135-6135
 
-## Mengubah konten
-
-- Teks layanan ada di `index.html`, di dalam array `const S=[...]` pada bagian `<script>`.
-- Foto galeri ada di array `const W=[...]`.
-- Ganti gambar dengan mengunggah file baru bernama sama ke folder `assets/`.
+Panduan lengkap: [PANDUAN.md](PANDUAN.md)
