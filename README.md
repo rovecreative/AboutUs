@@ -10,7 +10,7 @@ Website company profile **Rove Creative**, production house & studio kreatif di 
 | Halaman | Alamat | Isi |
 |---|---|---|
 | Beranda | https://rovecreative.id | Filosofi *Capture. Create. Empower.*, *Create Your Story Now.*, pintu masuk ke Production dan Academy, portofolio, tentang Rove, FAQ, brief WhatsApp |
-| Production | https://rovecreative.id/production | Paket Standard (syuting) dan Premium (syuting + color grading), cara kerja sama |
+| Production | https://rovecreative.id/production | Paket Standard (syuting) dan Premium (syuting + editing), cara kerja sama |
 | Academy | https://rovecreative.id/academy | Workshop, webinar, dan buku digital |
 
 Detail paket dan program hanya tampil di halamannya masing-masing.

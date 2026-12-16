@@ -142,7 +142,7 @@ run(()=>{
   }).join("");
 });
 
-/* color grading compare (optional, production page) */
+/* before/after editing compare (optional, production page) */
 run(()=>{
   const g=$("#grade");if(!g)return;
   const b=safe(R.gradingSebelum),a=safe(R.gradingSesudah);if(!b||!a)return;

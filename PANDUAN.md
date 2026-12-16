@@ -36,7 +36,7 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | 6 | Logo klien | Strip "Dipercaya oleh" di Beranda | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
 | 7 | Angka nyata | Bagian Tentang di Beranda | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
 | 8 | Harga paket Standard & Premium (opsional) | Halaman Production | Isi di `paket` → `harga`, contoh `"Mulai Rp 3.500.000"` |
-| 9 | 1 pasang frame sebelum & sesudah color grading | Halaman Production, slider "Lihat bedanya color grading" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
+| 9 | 1 pasang frame sebelum & sesudah editing | Halaman Production, slider "Lihat bedanya sebelum dan sesudah editing" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
 | 10 | Link pendaftaran/pembelian | Halaman Academy | Workshop, webinar, buku digital. Kalau kosong, tombol diarahkan ke WhatsApp |
 | 11 | Email bisnis, channel YouTube (opsional) | Footer | |
 | 12 | Kalimat penguat tombol (opsional) | Di bawah tombol WhatsApp utama Beranda | Contoh `"Konsultasi pertama gratis."`, isi hanya kalau memang benar |
@@ -69,7 +69,7 @@ Video yang diklik diputar di jendela pemutar di halaman yang sama. Di bawah pemu
   gambar: "assets/portofolio/aftermovie-seminar.jpg",
   klien: "Universitas Contoh",
   tahun: "2026",
-  deskripsi: "Aftermovie 2 menit, multi-kamera, dengan color grading."
+  deskripsi: "Aftermovie 2 menit, multi-kamera, sudah diedit."
 },
 ```
 
@@ -84,12 +84,12 @@ Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus
 ```js
 {
   nama: "Premium",
-  ringkas: "Syuting + color grading",
-  deskripsi: "Untuk kamu yang ingin footage dengan warna yang terasa sinematik.",
+  ringkas: "Syuting + editing",
+  deskripsi: "Untuk kamu yang ingin terima beres: video sudah diedit dan siap tayang.",
   poin: [
     "Semua yang ada di paket Standard",
-    "Color grading: warna footage diolah supaya terasa sinematik",
-    "File hasil color grading diserahkan ke kamu"
+    "Editing: footage disusun jadi video yang siap tayang",
+    "File video hasil editing diserahkan ke kamu"
   ],
   harga: "",                 // contoh "Mulai Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek"
   tombol: "Pilih paket Premium",
@@ -97,7 +97,7 @@ Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus
 },
 ```
 
-Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (syuting + color grading). Bisa info jadwal dan harganya?"*
+Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (syuting + editing). Bisa info jadwal dan harganya?"*
 
 **Program Academy** (halaman Academy) ada di bagian `academy`: Workshop, Webinar, dan Buku Digital. Item pertama tampil sebagai kartu kuning. Isi `link` dengan halaman pendaftaran atau pembelian; kalau kosong, tombolnya membuka WhatsApp.
 

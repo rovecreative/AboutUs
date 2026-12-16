@@ -63,13 +63,13 @@ window.ROVE = {
       deskripsi: ""
     },
     {
-      judul: "Color grading",
+      judul: "Editing",
       kategori: "Production",
       video: "",
       gambar: "assets/edit.jpg",
       klien: "",
       tahun: "",
-      deskripsi: "Mengolah warna supaya footage terasa sinematik."
+      deskripsi: "Menyusun footage jadi video yang enak ditonton sampai habis."
     },
     {
       judul: "Konten Reels & TikTok",
@@ -128,12 +128,12 @@ window.ROVE = {
     },
     {
       nama: "Premium",
-      ringkas: "Syuting + color grading",
-      deskripsi: "Untuk kamu yang ingin footage dengan warna yang terasa sinematik.",
+      ringkas: "Syuting + editing",
+      deskripsi: "Untuk kamu yang ingin terima beres: video sudah diedit dan siap tayang.",
       poin: [
         "Semua yang ada di paket Standard",
-        "Color grading: warna footage diolah supaya terasa sinematik",
-        "File hasil color grading diserahkan ke kamu"
+        "Editing: footage disusun jadi video yang siap tayang",
+        "File video hasil editing diserahkan ke kamu"
       ],
       harga: "",
       tombol: "Pilih paket Premium",
@@ -141,7 +141,7 @@ window.ROVE = {
     }
   ],
 
-  /* 6. CONTOH COLOR GRADING (halaman Production, opsional) ------------- */
+  /* 6. CONTOH SEBELUM & SESUDAH EDITING (halaman Production, opsional) - */
   // Dua gambar dari frame yang sama: sebelum dan sesudah di-grade.
   // Kalau keduanya diisi, muncul slider "geser untuk membandingkan".
   gradingSebelum: "",
