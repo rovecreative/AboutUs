@@ -2,7 +2,7 @@
 
 Semua isi yang sering berubah (nomor WhatsApp, video portofolio, klien, testimoni, harga, produk, FAQ) ada di satu file: **`konten.js`**. Kamu tidak perlu menyentuh kode website.
 
-Website: https://rovecreative.github.io/AboutUs/
+Website: https://rovecreative.id
 
 ---
 
@@ -142,3 +142,22 @@ Hampir selalu karena salah ketik di `konten.js`. Yang paling sering:
 Cara cepat memperbaiki: buka `konten.js` di GitHub → klik **History** → buka perubahan terakhir untuk melihat apa yang berubah, lalu perbaiki atau kembalikan.
 
 Selama `konten.js` error, bagian utama website (layanan, cara kerja, tentang, kontak, tombol WhatsApp) tetap tampil. Yang tersembunyi hanya portofolio, Academy, dan FAQ, sampai filenya diperbaiki.
+
+---
+
+## 10. Domain rovecreative.id
+
+- Nama domain disimpan di file **`CNAME`** (isinya hanya `rovecreative.id`). Jangan dihapus, karena tanpa file ini website kembali ke alamat lama.
+- Pengaturan DNS ada di panel registrar tempat domain dibeli:
+
+| Tipe | Host/Nama | Nilai |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | rovecreative.github.io |
+| TXT | `_github-pages-challenge-rovecreative` | kode verifikasi dari GitHub (biarkan tetap ada) |
+
+- **Perpanjang domain setiap tahun.** Kalau domain kedaluwarsa, website tidak bisa dibuka dan nama domain bisa dibeli orang lain. Aktifkan perpanjangan otomatis di registrar kalau tersedia.
+- Kalau suatu saat pindah ke domain lain: ganti isi `CNAME`, lalu di `index.html` ganti semua `https://rovecreative.id/` (ada di bagian atas file dan di bagian data untuk mesin pencari), juga di `robots.txt` dan `sitemap.xml`.
