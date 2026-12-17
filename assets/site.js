@@ -185,7 +185,7 @@ run(()=>{
   f.addEventListener("submit",e=>{
     e.preventDefault();if(!cur)return;
     const nama=txt($("#oNama").value),wa=txt($("#oWa").value),email=txt($("#oEmail").value);
-    if(!nama||wa.replace(/\D/g,"").length<9){$("#oErr").hidden=false;return}
+    if(!nama||wa.replace(/\D/g,"").length<9||!/^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']{2,}$/.test(email)){$("#oErr").hidden=false;return}
     const data={nama,wa,email,produk:cur.produk,harga:cur.harga,halaman:page,tujuan:cur.go?"Pembayaran":"WhatsApp",web:$("#oWeb").value};
     const body=JSON.stringify(data);
     try{if(!(navigator.sendBeacon&&navigator.sendBeacon(api,new Blob([body],{type:"text/plain"}))))throw 0}

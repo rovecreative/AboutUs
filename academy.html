@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=202612172002">
+<link rel="stylesheet" href="assets/site.css?v=202612172015">
 </head>
 <body data-page="Academy">
 
@@ -109,21 +109,21 @@
     <button class="o-x" id="oClose" type="button" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <form id="oForm" method="dialog" novalidate>
       <h3 id="oTitle">Pesan <span id="oProd">produk</span></h3>
-      <p class="o-sub">Isi data singkat supaya tim kami bisa memproses pesananmu.</p>
+      <p class="o-sub">Isi data singkat supaya tim kami bisa memproses pesananmu. Konfirmasinya kami kirim ke email kamu.</p>
       <label for="oNama">Nama</label>
       <input id="oNama" name="nama" autocomplete="name" required maxlength="80">
       <label for="oWa">Nomor WhatsApp</label>
       <input id="oWa" name="wa" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25" placeholder="08xx-xxxx-xxxx">
-      <label for="oEmail">Email <span>(opsional)</span></label>
-      <input id="oEmail" name="email" type="email" autocomplete="email" maxlength="120">
+      <label for="oEmail">Email</label>
+      <input id="oEmail" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="nama@email.com">
       <input class="o-hp" id="oWeb" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="o-err" id="oErr" hidden>Isi nama dan nomor WhatsApp yang aktif dulu, ya.</p>
+      <p class="o-err" id="oErr" hidden>Isi nama, nomor WhatsApp, dan email yang aktif dulu, ya.</p>
       <button class="btn btn-y" type="submit" id="oGo">Lanjut</button>
       <p class="o-note">Data ini hanya dipakai Rove Creative untuk memproses dan menindaklanjuti pesananmu.</p>
     </form>
     <div id="oDone" hidden>
       <h3>Terima kasih!</h3>
-      <p class="o-sub">Halaman berikutnya sudah dibuka di tab baru. Kalau tidak muncul, chat kami lewat <a href="https://wa.me/6285111356135" data-wa>WhatsApp</a>.</p>
+      <p class="o-sub">Konfirmasi sudah kami kirim ke email kamu (cek juga folder Spam/Promosi). Halaman berikutnya sudah dibuka di tab baru. Kalau tidak muncul, chat kami lewat <a href="https://wa.me/6285111356135" data-wa>WhatsApp</a>.</p>
     </div>
   </div>
 </dialog>
@@ -138,8 +138,8 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
-<script src="konten.js?v=202612172002"></script>
-<script src="assets/site.js?v=202612172002"></script>
+<script src="konten.js?v=202612172015"></script>
+<script src="assets/site.js?v=202612172015"></script>
 <!-- Cloudflare Web Analytics (hanya dihitung di rovecreative.id) -->
 <script>if(/(^|\.)rovecreative\.id$/.test(location.hostname)){var s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "68c2fe101d6d444d81768a5c5d207c0c"}');document.body.appendChild(s)}</script>
 </body>

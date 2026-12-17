@@ -216,11 +216,13 @@ Kode penghitungnya ada di bagian bawah `index.html`, `production.html`, dan `aca
 
 ## 13. Dapur: siapa saja yang klik Beli
 
-Di halaman Production dan Academy, tombol paket/program membuka formulir singkat (nama, WhatsApp, email opsional). Setelah diisi, datanya tersimpan ke spreadsheet **Rove Creative — Dapur** di Google Drive studiosrove@gmail.com, lalu pengunjung diarahkan ke link pembayaran (kalau `bayar`/`link` diisi) atau ke WhatsApp.
+Di halaman Production dan Academy, tombol paket/program membuka formulir singkat (nama, WhatsApp, email). Setelah diisi, datanya tersimpan ke spreadsheet **Rove Creative — Dapur** di Google Drive studiosrove@gmail.com, lalu pengunjung diarahkan ke link pembayaran (kalau `bayar`/`link` diisi) atau ke WhatsApp.
 
 - Tab **Pesanan**: satu baris per orang yang klik Beli (waktu, nama, WhatsApp, email, produk, halaman, lanjut ke mana). Ubah kolom **Status** (Klik beli, Sudah dihubungi, Sudah bayar, Batal) setelah kamu follow-up atau mengecek dashboard Midtrans.
 - Tab **Ringkasan**: jumlah klik Beli per produk, yang sudah bayar, persentase konversi, serta jumlah hari ini dan 7 hari terakhir.
 
 Pengaturannya ada di `konten.js`, isian `dapur`. Kosongkan (`""`) untuk mematikan formulir; tombol kembali langsung ke WhatsApp/pembayaran. Kode Google Apps Script-nya disimpan sebagai cadangan di `tools/dapur-apps-script.gs`.
+
+Setiap pengisi formulir otomatis menerima **email konfirmasi** dari studiosrove@gmail.com (pengirim tampil sebagai "Rove Creative"). Batas kirim akun Gmail biasa sekitar 100 email per hari. Kolom **Catatan** menunjukkan apakah email konfirmasi terkirim.
 
 Hapus baris contoh bertuliskan "TES (hapus baris ini)" di tab Pesanan.
