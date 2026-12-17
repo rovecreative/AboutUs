@@ -121,7 +121,7 @@ window.ROVE = {
   // gambar : opsional. Kosong = thumbnail YouTube diambil otomatis.
   // Video pertama tampil paling besar. Bagian ini tersembunyi selama daftarnya kosong.
   videoProduction: [
-    { judul: "Intro Men's Fashion Week Universitas Terbuka", video: "https://drive.google.com/file/d/1w9aFrVlyd9FSaceMp6aAQxj51MfzF9X1/view", gambar: "assets/video/mfw-ut-tenun-baduy.jpg", deskripsi: "Video pembuka Inovasi Fashion Tenun Baduy." },
+    { judul: "Intro Men's Fashion Week Universitas Terbuka", video: "https://drive.google.com/file/d/1w9aFrVlyd9FSaceMp6aAQxj51MfzF9X1/view", gambar: "assets/video/mfw-ut-tenun-baduy.jpg", deskripsi: "" },
     // { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
   ],
   videoAcademy: [
