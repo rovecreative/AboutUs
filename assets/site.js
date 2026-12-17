@@ -170,7 +170,7 @@ run(()=>{
 /* order form → dapur (Google Sheets), then payment link or WhatsApp */
 run(()=>{
   const api=txt(R.dapur),dlg=$("#order");
-  if(!/^https:\/\/script\.google\.com\//.test(api)||!dlg||typeof dlg.showModal!=="function")return;
+  if(!/^https:\/\/script\.google\.com\//.test(api)||!/(^|\.)rovecreative\.id$/.test(location.hostname)||!dlg||typeof dlg.showModal!=="function")return;
   const f=$("#oForm"),page=document.body.dataset.page||"";let cur=null;
   $$("[data-order]").forEach(b=>b.addEventListener("click",e=>{
     e.preventDefault();
