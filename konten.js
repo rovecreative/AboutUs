@@ -113,6 +113,20 @@ window.ROVE = {
     }
   ],
 
+  /* VIDEO YANG BISA DIPUTAR LANGSUNG DI HALAMAN -------------------------- */
+  // videoProduction → tampil di halaman Production ("Hasil produksi kami")
+  // videoAcademy    → tampil di halaman Academy ("Cuplikan kelas")
+  // video  : link YouTube / Shorts / Vimeo / Google Drive / Instagram Reels / TikTok,
+  //          atau file MP4 di folder assets (contoh "assets/video/podcast.mp4")
+  // gambar : opsional. Kosong = thumbnail YouTube diambil otomatis.
+  // Video pertama tampil paling besar. Bagian ini tersembunyi selama daftarnya kosong.
+  videoProduction: [
+    // { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
+  ],
+  videoAcademy: [
+    // { judul: "Workshop AI untuk konten", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "" },
+  ],
+
   /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
   // sorot: true  → paket tampil menonjol (kartu hitam).
   // harga        → contoh "Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek".

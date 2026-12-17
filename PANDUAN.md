@@ -226,3 +226,25 @@ Pengaturannya ada di `konten.js`, isian `dapur`. Kosongkan (`""`) untuk mematika
 Setiap pengisi formulir otomatis menerima **email konfirmasi** dari studiosrove@gmail.com (pengirim tampil sebagai "Rove Creative"). Batas kirim akun Gmail biasa sekitar 100 email per hari. Kolom **Catatan** menunjukkan apakah email konfirmasi terkirim.
 
 Hapus baris contoh bertuliskan "TES (hapus baris ini)" di tab Pesanan.
+
+---
+
+## 14. Video yang bisa diputar langsung di halaman
+
+Di `konten.js` ada dua daftar:
+
+- `videoProduction` → bagian **"Hasil produksi kami"** di halaman Production
+- `videoAcademy` → bagian **"Cuplikan kelas"** di halaman Academy
+
+Contoh isi:
+
+```js
+videoProduction: [
+  { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
+  { judul: "Company profile PT Contoh", video: "assets/video/compro.mp4", gambar: "assets/video/compro.jpg", deskripsi: "" },
+],
+```
+
+Pengunjung klik gambar → video langsung diputar di tempat, tanpa pindah halaman. Video pertama tampil paling besar. Selama daftarnya kosong, bagian ini tidak muncul.
+
+**Saran:** upload video ke YouTube (boleh *Unlisted*) lalu tempel link-nya. Lebih ringan dan kualitasnya menyesuaikan internet penonton. File MP4 langsung juga bisa (taruh di folder `assets/video/`), tapi upload lewat web GitHub maksimal 25 MB per file, jadi hanya cocok untuk klip pendek.

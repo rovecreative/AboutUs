@@ -122,6 +122,31 @@ run(()=>{
   if(q&&T.length){q.innerHTML=T.map(t=>`<figure class="quote"><blockquote>“${esc(t.kutipan)}”</blockquote><figcaption><b>${esc(t.nama)}</b>${txt(t.peran)?`<span>${esc(t.peran)}</span>`:""}</figcaption></figure>`).join("");$("#testimoni").hidden=false}
 });
 
+/* inline videos (production / academy pages) */
+run(()=>{
+  const box=$("#vids");if(!box)return;
+  const key=box.dataset.list,V=list(R[key]).map(x=>({x,v:parseVideo(x.video)})).filter(o=>o.v&&o.v.kind!=="link");
+  if(!V.length)return;
+  box.innerHTML=V.map(({x,v},i)=>{
+    const poster=safe(x.gambar)||v.thumb||"";
+    return `<figure class="vid${i===0?" feat":""}${v.tall?" tall":""}" data-i="${i}">
+      <div class="vid-frame">${v.kind==="file"&&!poster
+        ?`<video src="${esc(v.src)}#t=0.1" controls playsinline preload="metadata"></video>`
+        :`<button class="vid-play" type="button" aria-label="Putar video ${esc(x.judul||"")}">${poster?`<img src="${esc(poster)}" alt="" loading="lazy">`:""}<span class="vid-btn">${ico("play")}</span></button>`}</div>
+      ${txt(x.judul)||txt(x.deskripsi)?`<figcaption>${txt(x.judul)?`<b>${esc(x.judul)}</b>`:""}${txt(x.deskripsi)?`<span>${esc(x.deskripsi)}</span>`:""}</figcaption>`:""}
+    </figure>`;
+  }).join("");
+  $$(".vid-play",box).forEach(b=>b.addEventListener("click",()=>{
+    const fig=b.closest(".vid"),{x,v}=V[+fig.dataset.i];
+    $$(".vid video",box).forEach(el=>el.pause());
+    b.parentElement.innerHTML=v.kind==="file"
+      ?`<video src="${esc(v.src)}" controls autoplay playsinline></video>`
+      :`<iframe src="${esc(v.src)}" title="${esc(x.judul||"Video Rove Creative")}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  }));
+  $$(".vid img",box).forEach(im=>im.addEventListener("error",()=>im.remove(),{once:true}));
+  box.closest("section").hidden=false;
+});
+
 /* production packages */
 run(()=>{
   const box=$("#pkgs");if(!box)return;
