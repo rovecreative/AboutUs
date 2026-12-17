@@ -197,3 +197,17 @@ Selama `konten.js` error, bagian utama website (layar pembuka, tentang, cara ker
 
 - **Perpanjang domain tepat waktu.** Kalau domain kedaluwarsa, website tidak bisa dibuka dan nama domain bisa dibeli orang lain. Aktifkan perpanjangan otomatis di registrar kalau tersedia.
 - Kalau suatu saat pindah ke domain lain: ganti isi `CNAME`, lalu ganti semua `https://rovecreative.id/` di bagian atas `index.html`, `production.html`, dan `academy.html`, di `assets/site.js` (data untuk mesin pencari), juga di `robots.txt` dan `sitemap.xml`.
+
+---
+
+## 12. Melihat jumlah pengunjung
+
+Statistik pengunjung memakai **Cloudflare Web Analytics** (gratis, tanpa cookie).
+
+1. Buka https://dash.cloudflare.com dan masuk dengan akun Google **studiosrove@gmail.com**
+2. Menu kiri: **Analytics & Logs → Web Analytics** (di tampilan baru: **Observability → Analytics → Web analytics**), lalu klik **rovecreative.id**
+3. Pilih rentang waktu di kanan atas (24 jam, 7 hari, 30 hari)
+
+Yang terlihat: jumlah kunjungan dan halaman dilihat, halaman paling populer, asal pengunjung (*Referer*: Instagram, TikTok, Google, dll), negara, dan perangkat.
+
+Kode penghitungnya ada di bagian bawah `index.html`, `production.html`, dan `academy.html` (komentar "Cloudflare Web Analytics"), dan hanya menghitung kunjungan di rovecreative.id. Jangan dihapus.
