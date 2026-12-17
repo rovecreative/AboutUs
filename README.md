@@ -29,6 +29,7 @@ Detail paket dan program hanya tampil di halamannya masing-masing.
 | `assets/` | Logo, foto, ikon, dan gambar untuk dibagikan di media sosial |
 | `.nojekyll` | Agar GitHub Pages menyajikan file apa adanya |
 | `CNAME` | Nama domain website (`rovecreative.id`) untuk GitHub Pages |
+| `tools/dapur-apps-script.gs` | Cadangan kode "dapur" (Google Apps Script) yang mencatat klik Beli ke Google Sheets |
 | `404.html` | Halaman yang tampil kalau alamat yang dibuka tidak ada |
 | `robots.txt`, `sitemap.xml` | Petunjuk untuk mesin pencari seperti Google |
 

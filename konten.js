@@ -25,6 +25,10 @@
 window.ROVE = {
 
   /* 1. KONTAK --------------------------------------------------------- */
+  // Alamat "dapur" (Google Apps Script) untuk mencatat siapa saja yang klik Beli.
+  // Kosongkan ("") untuk mematikan formulir pesanan.
+  dapur: "https://script.google.com/macros/s/AKfycbynZ9E9zd1ecFmoge7Bcdm72L7ShiC8taZ1QoN6TzaQ5zXOBqlS7p34OuOFvlBOf3xB8g/exec",
+
   whatsapp: "6285111356135",          // format internasional: 62 + nomor tanpa angka 0 di depan
   whatsappTampil: "0851-1135-6135",   // nomor yang ditampilkan di website
   pesanWhatsapp: "Halo Rove Creative! Saya mau diskusi proyek.", // pesan otomatis saat tombol WhatsApp diklik
@@ -112,6 +116,7 @@ window.ROVE = {
   /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
   // sorot: true  → paket tampil menonjol (kartu hitam).
   // harga        → contoh "Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek".
+  // bayar        → link pembayaran Midtrans (Payment Link). Kosong = tombol membuka WhatsApp.
   paket: [
     {
       nama: "Standard",
@@ -123,6 +128,7 @@ window.ROVE = {
         "File hasil syuting diserahkan ke kamu"
       ],
       harga: "",
+      bayar: "",
       tombol: "Pilih paket Standard",
       sorot: false
     },
@@ -136,20 +142,21 @@ window.ROVE = {
         "File video hasil editing diserahkan ke kamu"
       ],
       harga: "",
+      bayar: "",
       tombol: "Pilih paket Premium",
       sorot: true
     }
   ],
 
   /* 6. CONTOH SEBELUM & SESUDAH EDITING (halaman Production, opsional) - */
-  // Dua gambar dari frame yang sama: sebelum dan sesudah di-grade.
+  // Dua gambar dari frame yang sama: sebelum dan sesudah diedit.
   // Kalau keduanya diisi, muncul slider "geser untuk membandingkan".
   gradingSebelum: "",
   gradingSesudah: "",
 
   /* 7. PROGRAM ACADEMY (halaman Academy) ------------------------------- */
   // Item pertama tampil sebagai sorotan (kartu kuning).
-  // link   : halaman pendaftaran/pembelian. Kalau kosong, tombol diarahkan ke WhatsApp.
+  // link   : halaman pendaftaran/pembelian atau link pembayaran Midtrans. Kosong = WhatsApp.
   // gambar, poin, harga : opsional.
   academy: [
     {

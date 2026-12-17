@@ -137,7 +137,7 @@ run(()=>{
       ${txt(k.deskripsi)?`<p class="desc">${esc(k.deskripsi)}</p>`:""}
       ${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
       <p class="cost">${price?`Mulai dari<b>${esc(price)}</b>`:"Harga menyesuaikan kebutuhan proyek"}</p>
-      <a class="btn ${k.sorot?"btn-y":"btn-k"}" href="https://wa.me/${WA}" data-wa="${esc(msg)}">${ico("wa")}${esc(txt(k.tombol)||"Pilih paket "+txt(k.nama))}</a>
+      <a class="btn ${k.sorot?"btn-y":"btn-k"}" href="https://wa.me/${WA}" data-wa="${esc(msg)}" data-order="${esc("Paket "+txt(k.nama))}" data-harga="${esc(price)}" data-go="${esc(safe(k.bayar))}">${ico("wa")}${esc(txt(k.tombol)||"Pilih paket "+txt(k.nama))}</a>
     </article>`;
   }).join("");
 });
@@ -159,11 +159,41 @@ run(()=>{
     const img=safe(a.gambar),link=safe(a.link),label=esc(txt(a.tombol)||"Tanya lewat WhatsApp"),cls=i===0?"btn-k":"btn-y";
     const pts=Array.isArray(a.poin)?a.poin.map(txt).filter(Boolean):[];
     const price=txt(a.harga);
-    const btn=link?`<a class="btn ${cls}" href="${esc(link)}" target="_blank" rel="noopener">${label}</a>`
-      :`<a class="btn ${cls}" href="https://wa.me/${WA}" data-wa="${esc("Halo Rove Creative! Saya mau tanya soal "+txt(a.judul)+" di Rove Academy.")}">${ico("wa")}${label}</a>`;
+    const od=`data-order="${esc(txt(a.judul))}" data-harga="${esc(price)}" data-go="${esc(link)}"`;
+    const btn=link?`<a class="btn ${cls}" href="${esc(link)}" target="_blank" rel="noopener" ${od}>${label}</a>`
+      :`<a class="btn ${cls}" href="https://wa.me/${WA}" data-wa="${esc("Halo Rove Creative! Saya mau tanya soal "+txt(a.judul)+" di Rove Academy.")}" ${od}>${ico("wa")}${label}</a>`;
     return `<article class="aca-card${i===0?" feat":""}" id="${esc(slug(a.judul))}">${img&&i>0?`<img src="${esc(img)}" alt="" loading="lazy">`:""}<div class="aca-txt"><h3>${esc(a.judul)}</h3><p>${esc(a.deskripsi)}</p>${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${price?`<p class="aca-price">Mulai dari <b>${esc(price)}</b></p>`:""}${btn}</div></article>`;
   }).join("");
   $$("#aca img").forEach(im=>im.addEventListener("error",()=>im.remove(),{once:true}));
+});
+
+/* order form → dapur (Google Sheets), then payment link or WhatsApp */
+run(()=>{
+  const api=txt(R.dapur),dlg=$("#order");
+  if(!/^https:\/\/script\.google\.com\//.test(api)||!dlg||typeof dlg.showModal!=="function")return;
+  const f=$("#oForm"),page=document.body.dataset.page||"";let cur=null;
+  $$("[data-order]").forEach(b=>b.addEventListener("click",e=>{
+    e.preventDefault();
+    cur={produk:b.dataset.order,harga:b.dataset.harga||"",go:b.dataset.go||""};
+    $("#oProd").textContent=cur.produk;
+    $("#oGo").textContent=cur.go?"Lanjut ke pembayaran":"Lanjut ke WhatsApp";
+    f.hidden=false;$("#oDone").hidden=true;$("#oErr").hidden=true;
+    dlg.showModal();setTimeout(()=>$("#oNama").focus(),30);
+  }));
+  $("#oClose").addEventListener("click",()=>dlg.close());
+  dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+  f.addEventListener("submit",e=>{
+    e.preventDefault();if(!cur)return;
+    const nama=txt($("#oNama").value),wa=txt($("#oWa").value),email=txt($("#oEmail").value);
+    if(!nama||wa.replace(/\D/g,"").length<9){$("#oErr").hidden=false;return}
+    const data={nama,wa,email,produk:cur.produk,harga:cur.harga,halaman:page,tujuan:cur.go?"Pembayaran":"WhatsApp",web:$("#oWeb").value};
+    const body=JSON.stringify(data);
+    try{if(!(navigator.sendBeacon&&navigator.sendBeacon(api,new Blob([body],{type:"text/plain"}))))throw 0}
+    catch(_){fetch(api,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body}).catch(()=>{})}
+    const url=cur.go||waUrl(`Halo Rove Creative! Saya ${nama}, tertarik dengan ${cur.produk}. Bisa info jadwal dan harganya?`);
+    window.open(url,"_blank","noopener");
+    f.hidden=true;$("#oDone").hidden=false;f.reset();
+  });
 });
 
 /* faq (home) */
