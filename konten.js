@@ -139,7 +139,7 @@ window.ROVE = {
       deskripsi: "Untuk kamu yang butuh hasil syuting yang rapi dan sudah punya editor sendiri.",
       poin: [
         "Syuting dengan kamera, lighting, dan audio yang tertata",
-        "Untuk podcast, event, company profile, video komersial, atau konten media sosial",
+        "Untuk Event, Company Profile, dan Documentary",
         "File hasil syuting diserahkan ke kamu"
       ],
       harga: "",
