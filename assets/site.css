@@ -61,7 +61,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .links{display:flex;gap:2px;margin-left:auto}
 .links a{font-size:14px;font-weight:500;color:rgba(255,255,255,.74);text-decoration:none;padding:10px 12px;border-radius:999px;transition:color .2s,background .2s}
 .links a:hover{color:#fff;background:var(--s2)}
-.nav .btn{min-height:44px;padding:0 18px;font-size:14px;margin-left:8px}
 .menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ld);background:none;cursor:pointer;padding:0}
 .menu span{display:block;width:18px;height:2px;margin:4px auto;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
 .menu[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
@@ -366,8 +365,7 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;padding:8px var(--pad) 20px;background:#000;border-bottom:1px solid var(--ld)}
   .links.open{display:flex}
   .links a{padding:14px 8px;font-size:16px;border-radius:10px}
-  .nav .btn{margin-left:auto}
-  .menu{margin-left:8px}
+  .menu{margin-left:auto}
   .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
   .steps::before{display:none}
 }
@@ -408,7 +406,6 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   .foot{padding-bottom:96px}
 }
 @media (max-width:600px){
-  .nav .btn{display:none}
   .fgrid{grid-template-columns:minmax(0,1fr)}
   .btn{white-space:normal;text-align:center}
   .cta-row .btn,.steps-cta .btn,.pkg .btn,.endcta .btn{width:100%}
