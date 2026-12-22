@@ -201,7 +201,8 @@ window.ROVE = {
       harga: "",
       link: "https://lynk.id/rovestudios/70eryx4qm91m",
       langsung: true,
-      tombol: "Join Sekarang"
+      ikon: "komunitas",
+      tombol: "Investasi Sekarang"
     }
   ],
 

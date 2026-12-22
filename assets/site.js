@@ -185,7 +185,7 @@ run(()=>{
     const pts=Array.isArray(a.poin)?a.poin.map(txt).filter(Boolean):[];
     const price=txt(a.harga);
     const od=`data-order="${esc(txt(a.judul))}" data-harga="${esc(price)}" data-go="${esc(link)}"`;
-    const btn=link?`<a class="btn ${cls}" href="${esc(link)}" target="_blank" rel="noopener"${a.langsung===true?"":" "+od}>${label}</a>`
+    const btn=link?`<a class="btn ${cls}" href="${esc(link)}" target="_blank" rel="noopener"${a.langsung===true?"":" "+od}>${a.ikon==="komunitas"?ico("team"):""}${label}</a>`
       :`<a class="btn ${cls}" href="https://wa.me/${WA}" data-wa="${esc("Halo Rove Creative! Saya mau tanya soal "+txt(a.judul)+" di Rove Academy.")}" ${od}>${ico("wa")}${label}</a>`;
     return `<article class="aca-card${feat?" feat":""}" id="${esc(slug(a.judul))}">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:""}<div class="aca-txt"><h3>${esc(a.judul)}</h3><p>${esc(a.deskripsi)}</p>${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${price?`<p class="aca-price">Mulai dari <b>${esc(price)}</b></p>`:""}${btn}</div></article>`;
   }).join("");
