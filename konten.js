@@ -176,7 +176,7 @@ window.ROVE = {
   academy: [
     {
       judul: "Webinar",
-      deskripsi: "Sesi online untuk belajar bikin konten dari mana saja, seperti webinar Siap Ngonten.",
+      deskripsi: "Kelas online untuk belajar bareng mengembangkan akun media sosialmu. Mulai dari membangun mental ngonten, memanfaatkan AI, sampai materi seru lainnya.",
       gambar: "assets/edu.jpg",
       poin: [],
       harga: "",
