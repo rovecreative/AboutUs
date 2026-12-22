@@ -172,6 +172,7 @@ window.ROVE = {
   /* 7. PROGRAM ACADEMY (halaman Academy) ------------------------------- */
   // Item pertama tampil sebagai kartu kuning kalau tidak punya gambar.
   // link   : halaman pendaftaran/pembelian atau link pembayaran Midtrans. Kosong = WhatsApp.
+  // langsung : true = tombol langsung membuka link tanpa formulir pemesanan.
   // gambar, poin, harga : opsional.
   academy: [
     {
@@ -198,8 +199,9 @@ window.ROVE = {
       gambar: "assets/community.jpg",
       poin: [],
       harga: "",
-      link: "",
-      tombol: "Gabung community"
+      link: "https://lynk.id/rovestudios/70eryx4qm91m",
+      langsung: true,
+      tombol: "Join Sekarang"
     }
   ],
 
