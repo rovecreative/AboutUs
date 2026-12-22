@@ -312,7 +312,7 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
 .q+.q{padding-left:32px;border-left:1px solid var(--ld)}
 .q b{grid-column:1;font-size:clamp(22px,2.2vw,30px);font-weight:700;letter-spacing:-.02em;transition:color .2s}
 .q span{grid-column:1;color:var(--mute-d);font-size:15px}
-.q i{grid-column:2;grid-row:1/span 2;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--ld);color:#fff;transition:background .2s,color .2s,border-color .2s}
+.q i{grid-column:2;grid-row:1;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--ld);color:#fff;transition:background .2s,color .2s,border-color .2s}
 .q i svg{width:20px;height:20px}
 .q:hover b{color:var(--y)}
 .q:hover i{background:var(--y);border-color:var(--y);color:var(--ink)}
