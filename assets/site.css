@@ -108,12 +108,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* quick paths under the screen */
 
 /* clients (optional) */
-.clients{padding:28px var(--pad);border-top:1px solid var(--ld);border-bottom:1px solid var(--ld)}
-.clients .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px}
-.clients p{font-size:14px;color:var(--mute-d)}
-.clients ul{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px}
-.clients img{height:34px;width:auto;opacity:.85;filter:grayscale(1) brightness(1.6)}
-.clients span{font-weight:600;font-size:17px;color:rgba(255,255,255,.85)}
+.clients{padding:clamp(8px,2vw,24px) var(--pad) clamp(76px,9vw,132px)}
+.clients .wrap{text-align:center}
+.clients ul{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:32px 72px;margin-top:clamp(28px,3.5vw,44px)}
+.clients img{height:clamp(120px,13vw,168px);width:auto;display:block}
+.clients span{font-weight:600;font-size:20px;color:var(--ink)}
 
 /* portfolio: the reel */
 .works-band{background:var(--s1)}

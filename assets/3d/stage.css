@@ -1,0 +1,30 @@
+/* panggung 3D */
+:root{--vh3:100vh}@supports(height:100lvh){:root{--vh3:100lvh}}
+.journey{position:relative;margin-top:-73px;height:900vh;background:#0B0B0C}
+.journey .view{position:sticky;top:0;height:var(--vh3);overflow:hidden}
+.journey canvas,.m3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .8s}
+.ready canvas{opacity:1}
+.journey .veil{position:absolute;inset:0;opacity:0;pointer-events:none}
+.m3d{position:relative;overflow:hidden}
+.no3d .m3d,.no3d .journey canvas{display:none}
+/* judul tiap adegan */
+.cap{position:absolute;z-index:1;left:var(--pad);top:clamp(96px,13vh,132px);margin:0;color:#121214;font-size:clamp(60px,11vw,176px);font-weight:800;line-height:1;letter-spacing:-.05em;visibility:hidden;pointer-events:none}
+.cap.it{font-weight:600;letter-spacing:-.03em}
+.cap.side{top:50%;margin-top:-.45em;font-size:clamp(56px,9.4vw,168px)}
+@media(max-aspect-ratio:1/1){.cap:not(.side){font-size:clamp(60px,19vw,150px)}}
+.no3d .cap{position:static;visibility:visible;padding:8px var(--pad);color:#fff}
+/* beranda: judul dan dua pintu masuk, satu layar dengan logo 3D */
+.intro{position:absolute;z-index:2;left:0;right:0;bottom:calc(var(--vh3) - 100vh);padding:0 var(--pad) clamp(20px,4vh,40px);color:#fff}
+@supports(height:100svh){.intro{bottom:calc(var(--vh3) - 100svh)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.intro .quick{margin-top:clamp(16px,2.6vh,28px)}
+.intro .q{padding-top:20px;padding-bottom:0}
+.intro .reel{position:static;margin-top:18px}
+@media(max-width:760px){.intro .q,.intro .q+.q{padding:13px 0}.intro .q:last-child{border-bottom:0;padding-bottom:0}}
+@media(max-height:620px) and (min-width:761px){.intro .q{padding-top:12px}}
+.no3d .journey{display:block;height:auto!important;margin:0}.no3d .journey .view{position:static;height:auto}.no3d .intro{position:static;padding-block:64px}
+.faq-side .m3d{height:clamp(300px,32vw,440px);margin-top:24px}
+.close .m3d{height:clamp(320px,38vw,540px);margin-top:12px}
+.phero-pic.m3d{background:var(--y)}.phero-pic.m3d::before,.phero-pic.m3d::after{display:none}
+.no3d .phero-in{grid-template-columns:minmax(0,1fr)}
+@media(max-width:960px){.close .m3d,.faq-side .m3d{height:300px}}
