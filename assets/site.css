@@ -108,7 +108,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* quick paths under the screen */
 
 /* clients (optional) */
-.clients{padding:clamp(8px,2vw,24px) var(--pad) clamp(76px,9vw,132px)}
+.clients{padding:clamp(76px,9vw,132px) var(--pad) clamp(76px,9vw,132px)}
 .clients .wrap{text-align:center}
 .clients ul{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:32px 72px;margin-top:clamp(28px,3.5vw,44px)}
 .clients img{height:clamp(120px,13vw,168px);width:auto;display:block}

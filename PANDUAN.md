@@ -34,7 +34,7 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | 4 | Nama klien & tahun proyek | Kartu portofolio | Hanya kalau klien mengizinkan |
 | 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" di Beranda | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
 | 6 | Logo klien | Strip "Dipercaya oleh" di Beranda | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
-| 7 | Angka nyata | Bagian Tentang di Beranda | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
+| 7 | Angka nyata | Halaman About Us | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
 | 8 | Harga paket Standard & Premium (opsional) | Halaman Production | Isi di `paket` → `harga`, contoh `"Mulai Rp 3.500.000"` |
 | 9 | 1 pasang frame sebelum & sesudah editing | Halaman Production, slider "Lihat bedanya sebelum dan sesudah editing" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
 | 10 | Link pendaftaran/pembelian | Halaman Academy | Webinar, buku digital, community. Kalau kosong, tombol diarahkan ke WhatsApp |
@@ -151,7 +151,8 @@ Podcast 4 episode untuk YouTube.
 
 Teks yang jarang berubah ada di file halamannya masing-masing:
 
-- Beranda (layar pembuka, tentang kami): `index.html`
+- Beranda (layar pembuka): `index.html`
+- About Us: `about.html`
 - Production (judul halaman, cara kerja sama): `production.html`
 - Academy (judul halaman): `academy.html`
 
