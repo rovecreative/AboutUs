@@ -191,6 +191,15 @@ window.ROVE = {
       harga: "",
       link: "",
       tombol: "Dapatkan bukunya"
+    },
+    {
+      judul: "Community",
+      deskripsi: "Tempat kumpul para kreator untuk berbagi ide, saling belajar, dan tumbuh bareng bersama Rove.",
+      gambar: "assets/community.jpg",
+      poin: [],
+      harga: "",
+      link: "",
+      tombol: "Gabung community"
     }
   ],
 
