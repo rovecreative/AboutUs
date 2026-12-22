@@ -177,7 +177,7 @@ window.ROVE = {
     {
       judul: "Webinar",
       deskripsi: "Kelas online untuk belajar bareng mengembangkan akun media sosialmu. Mulai dari membangun mental ngonten, memanfaatkan AI, sampai materi seru lainnya.",
-      gambar: "assets/edu.jpg",
+      gambar: "assets/webinar.jpg",
       poin: [],
       harga: "",
       link: "",
