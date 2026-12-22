@@ -37,7 +37,7 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | 7 | Angka nyata | Bagian Tentang di Beranda | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
 | 8 | Harga paket Standard & Premium (opsional) | Halaman Production | Isi di `paket` → `harga`, contoh `"Mulai Rp 3.500.000"` |
 | 9 | 1 pasang frame sebelum & sesudah editing | Halaman Production, slider "Lihat bedanya sebelum dan sesudah editing" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
-| 10 | Link pendaftaran/pembelian | Halaman Academy | Workshop, webinar, buku digital. Kalau kosong, tombol diarahkan ke WhatsApp |
+| 10 | Link pendaftaran/pembelian | Halaman Academy | Webinar, buku digital. Kalau kosong, tombol diarahkan ke WhatsApp |
 | 11 | Email bisnis, channel YouTube (opsional) | Footer | |
 | 12 | Kalimat penguat tombol (opsional) | Di bawah tombol WhatsApp utama Beranda | Contoh `"Konsultasi pertama gratis."`, isi hanya kalau memang benar |
 
@@ -99,7 +99,7 @@ Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus
 
 Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (syuting + editing). Bisa info jadwal dan harganya?"*
 
-**Program Academy** (halaman Academy) ada di bagian `academy`: Workshop, Webinar, dan Buku Digital. Item pertama tampil sebagai kartu kuning. Isi `link` dengan halaman pendaftaran atau pembelian; kalau kosong, tombolnya membuka WhatsApp.
+**Program Academy** (halaman Academy) ada di bagian `academy`: Webinar dan Buku Digital. Isi `link` dengan halaman pendaftaran atau pembelian; kalau kosong, tombolnya membuka WhatsApp.
 
 ---
 

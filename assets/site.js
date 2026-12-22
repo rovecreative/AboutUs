@@ -181,13 +181,13 @@ run(()=>{
   const box=$("#aca");if(!box)return;
   const A=list(R.academy).filter(a=>txt(a.judul));if(!A.length)return;
   box.innerHTML=A.map((a,i)=>{
-    const img=safe(a.gambar),link=safe(a.link),label=esc(txt(a.tombol)||"Tanya lewat WhatsApp"),cls=i===0?"btn-k":"btn-y";
+    const img=safe(a.gambar),link=safe(a.link),label=esc(txt(a.tombol)||"Tanya lewat WhatsApp"),feat=i===0&&!img,cls=feat?"btn-k":"btn-y";
     const pts=Array.isArray(a.poin)?a.poin.map(txt).filter(Boolean):[];
     const price=txt(a.harga);
     const od=`data-order="${esc(txt(a.judul))}" data-harga="${esc(price)}" data-go="${esc(link)}"`;
     const btn=link?`<a class="btn ${cls}" href="${esc(link)}" target="_blank" rel="noopener" ${od}>${label}</a>`
       :`<a class="btn ${cls}" href="https://wa.me/${WA}" data-wa="${esc("Halo Rove Creative! Saya mau tanya soal "+txt(a.judul)+" di Rove Academy.")}" ${od}>${ico("wa")}${label}</a>`;
-    return `<article class="aca-card${i===0?" feat":""}" id="${esc(slug(a.judul))}">${img&&i>0?`<img src="${esc(img)}" alt="" loading="lazy">`:""}<div class="aca-txt"><h3>${esc(a.judul)}</h3><p>${esc(a.deskripsi)}</p>${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${price?`<p class="aca-price">Mulai dari <b>${esc(price)}</b></p>`:""}${btn}</div></article>`;
+    return `<article class="aca-card${feat?" feat":""}" id="${esc(slug(a.judul))}">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:""}<div class="aca-txt"><h3>${esc(a.judul)}</h3><p>${esc(a.deskripsi)}</p>${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${price?`<p class="aca-price">Mulai dari <b>${esc(price)}</b></p>`:""}${btn}</div></article>`;
   }).join("");
   $$("#aca img").forEach(im=>im.addEventListener("error",()=>im.remove(),{once:true}));
 });
@@ -279,7 +279,7 @@ run(()=>{
 run(()=>{
   const S=["instagram","tiktok","youtube"].map(k=>safe(R[k])).filter(Boolean);
   const base="https://rovecreative.id/";
-  const ld={"@context":"https://schema.org","@type":"ProfessionalService","name":"Rove Creative","description":"Production house dan studio kreatif di Jakarta: paket produksi video Standard dan Premium, serta Rove Academy (workshop, webinar, dan buku digital).","url":base,"telephone":"+"+WA,"image":base+"assets/og.jpg","logo":base+"assets/logo.png","address":{"@type":"PostalAddress","addressLocality":txt(R.kota)||D.kota,"addressCountry":"ID"},"sameAs":S};
+  const ld={"@context":"https://schema.org","@type":"ProfessionalService","name":"Rove Creative","description":"Production house dan studio kreatif di Jakarta: paket produksi video Standard dan Premium, serta Rove Academy (webinar dan buku digital).","url":base,"telephone":"+"+WA,"image":base+"assets/og.jpg","logo":base+"assets/logo.png","address":{"@type":"PostalAddress","addressLocality":txt(R.kota)||D.kota,"addressCountry":"ID"},"sameAs":S};
   const sc=document.createElement("script");sc.type="application/ld+json";sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);
 });
 

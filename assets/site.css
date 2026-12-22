@@ -201,6 +201,7 @@ button.work-in:hover img,a.work-in:hover img{transform:scale(1.04)}
 .aca-card .lens{gap:10px;font-size:15px;font-weight:500}
 .aca-card.feat .lens{font-size:16px;padding:18px 0 4px;border-top:1px solid rgba(0,0,0,.14)}
 .aca-card.feat .lens li::before{background:var(--ink)}
+.aca.row2{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
 .aca.row3{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none}
 .aca.row3 .aca-card.feat{grid-row:auto}
 .aca.row3 .aca-card.feat h3{font-size:clamp(30px,2.8vw,40px)}
@@ -372,7 +373,7 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
   .head,.about,.faq,.close,.grade,.phero-in,.pkgs{grid-template-columns:minmax(0,1fr)}
   .aca{grid-template-columns:minmax(0,1fr)}
   .aca-card.feat{grid-row:auto}
-  .aca.row3{grid-template-columns:minmax(0,1fr)}
+  .aca.row2,.aca.row3{grid-template-columns:minmax(0,1fr)}
   .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fgrid>div:first-child{grid-column:1/-1}
 }

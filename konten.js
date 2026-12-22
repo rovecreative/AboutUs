@@ -125,7 +125,7 @@ window.ROVE = {
     // { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
   ],
   videoAcademy: [
-    // { judul: "Workshop AI untuk konten", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "" },
+    // { judul: "Webinar AI untuk konten", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "" },
   ],
 
   /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
@@ -170,19 +170,10 @@ window.ROVE = {
   gradingSesudah: "",
 
   /* 7. PROGRAM ACADEMY (halaman Academy) ------------------------------- */
-  // Item pertama tampil sebagai sorotan (kartu kuning).
+  // Item pertama tampil sebagai kartu kuning kalau tidak punya gambar.
   // link   : halaman pendaftaran/pembelian atau link pembayaran Midtrans. Kosong = WhatsApp.
   // gambar, poin, harga : opsional.
   academy: [
-    {
-      judul: "Workshop",
-      deskripsi: "Belajar langsung bersama tim Rove: menemukan ide, menulis hook, syuting dengan HP, sampai membangun “tim AI” yang membantu riset, naskah, dan perencanaan konten.",
-      gambar: "",
-      poin: ["Untuk individu, UMKM, dan tim perusahaan", "Materi konten dan AI untuk bisnis"],
-      harga: "",
-      link: "",
-      tombol: "Tanya jadwal workshop"
-    },
     {
       judul: "Webinar",
       deskripsi: "Sesi online untuk belajar bikin konten dari mana saja, seperti webinar Siap Ngonten.",
