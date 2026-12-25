@@ -153,7 +153,8 @@ run(()=>{
   const K=list(R.paket).filter(k=>txt(k.nama));if(!K.length)return;
   box.innerHTML=K.map(k=>{
     const pts=Array.isArray(k.poin)?k.poin.map(txt).filter(Boolean):[];
-    const price=txt(k.harga);
+    const T=list(k.tarif).filter(t=>txt(t.jenis)&&txt(t.harga));
+    const price=txt(k.harga)||T.map(t=>txt(t.jenis)+" "+txt(t.harga)).join(", ");
     const msg=`Halo Rove Creative! Saya tertarik dengan paket Production ${txt(k.nama)}${txt(k.ringkas)?` (${txt(k.ringkas).toLowerCase()})`:""}. Bisa info jadwal dan harganya?`;
     return `<article class="pkg${k.sorot?" hot":""}" id="paket-${esc(slug(k.nama))}">
       <p class="tier">Paket</p>
@@ -161,10 +162,26 @@ run(()=>{
       ${txt(k.ringkas)?`<p class="sum">${esc(k.ringkas)}</p>`:""}
       ${txt(k.deskripsi)?`<p class="desc">${esc(k.deskripsi)}</p>`:""}
       ${pts.length?`<ul class="lens">${pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
-      <p class="cost">${price?`Mulai dari<b>${esc(price)}</b>`:"Harga menyesuaikan kebutuhan proyek"}</p>
+      ${T.length?`<dl class="tarif">${T.map(t=>`<div><dt>${esc(t.jenis)}</dt><dd>${esc(t.harga)}</dd></div>`).join("")}</dl>`:`<p class="cost">${price?`Mulai dari<b>${esc(price)}</b>`:"Harga menyesuaikan kebutuhan proyek"}</p>`}
       <a class="btn ${k.sorot?"btn-y":"btn-k"}" href="https://wa.me/${WA}" data-wa="${esc(msg)}" data-order="${esc("Paket "+txt(k.nama))}" data-harga="${esc(price)}" data-go="${esc(safe(k.bayar))}">${ico("wa")}${esc(txt(k.tombol)||"Pilih paket "+txt(k.nama))}</a>
     </article>`;
   }).join("");
+});
+
+/* Standard vs Premium table + reels editing packages (production page) */
+run(()=>{
+  const box=$("#cmp");if(!box)return;
+  const B=list(R.bandingkan).filter(b=>txt(b.isi));if(!B.length)return;
+  const cell=v=>v===true?'<span class="ck y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg><span class="sr">Termasuk</span></span>':'<span class="ck n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="sr">Tidak termasuk</span></span>';
+  box.innerHTML=`<h3>Bandingkan Standard dan Premium</h3><table><thead><tr><th scope="col"><span class="sr">Isi paket</span></th><th scope="col">Standard</th><th scope="col">Premium</th></tr></thead><tbody>${B.map(b=>`<tr><th scope="row">${esc(b.isi)}${txt(b.ket)?`<small>${esc(b.ket)}</small>`:""}</th><td>${cell(b.standard)}</td><td>${cell(b.premium)}</td></tr>`).join("")}</tbody></table>${txt(R.catatanPaket)?`<p class="fine">${esc(R.catatanPaket)}</p>`:""}`;
+  box.hidden=false;
+});
+run(()=>{
+  const box=$("#reelsList");if(!box)return;
+  const E=list(R.editingReels).filter(e=>txt(e.nama)&&txt(e.harga));if(!E.length)return;
+  box.innerHTML=E.map(e=>`<article class="rl${e.sorot?" hot":""}"><h3>${esc(e.nama)}</h3><p class="rp">${esc(e.harga)}</p><p class="rd">${[txt(e.per),txt(e.hemat)].filter(Boolean).map(esc).join("<br>")||"Cocok untuk coba dulu"}</p><a class="btn btn-k" href="https://wa.me/${WA}" data-wa="${esc(`Halo Rove Creative! Saya mau pesan editing reels ${txt(e.nama)} (${txt(e.harga)}).`)}" data-order="${esc("Editing Reels "+txt(e.nama))}" data-harga="${esc(txt(e.harga))}" data-go="${esc(safe(e.bayar))}">${ico("wa")}Pesan ${esc(e.nama)}</a></article>`).join("");
+  if(txt(R.catatanReels))$("#reelsNote").textContent=txt(R.catatanReels);
+  $("#reels").hidden=false;
 });
 
 /* before/after editing compare (optional, production page) */

@@ -130,17 +130,18 @@ window.ROVE = {
 
   /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
   // sorot: true  → paket tampil menonjol (kartu hitam).
-  // harga        → contoh "Rp 3.500.000". Kosong = "Harga menyesuaikan kebutuhan proyek".
+  // tarif        → harga per jenis video. Kalau kosong, dipakai isian harga.
   // bayar        → link pembayaran Midtrans (Payment Link). Kosong = tombol membuka WhatsApp.
   paket: [
     {
       nama: "Standard",
       ringkas: "Syuting saja",
       deskripsi: "Untuk kamu yang butuh hasil syuting yang rapi dan sudah punya editor sendiri.",
-      poin: [
-        "Syuting dengan kamera, lighting, dan audio yang tertata",
-        "Untuk Event, Company Profile, dan Documentary",
-        "File hasil syuting diserahkan ke kamu"
+      poin: [],
+      tarif: [
+        { jenis: "Event (1 hari)", harga: "Rp1.000.000" },
+        { jenis: "Company Profile", harga: "Rp1.500.000" },
+        { jenis: "Documentary", harga: "Rp2.000.000" }
       ],
       harga: "",
       bayar: "",
@@ -151,10 +152,11 @@ window.ROVE = {
       nama: "Premium",
       ringkas: "Syuting + editing",
       deskripsi: "Untuk kamu yang ingin terima beres: video sudah diedit dan siap tayang.",
-      poin: [
-        "Semua yang ada di paket Standard",
-        "Editing: footage disusun jadi video yang siap tayang",
-        "File video hasil editing diserahkan ke kamu"
+      poin: [],
+      tarif: [
+        { jenis: "Event (1 hari)", harga: "Rp2.500.000" },
+        { jenis: "Company Profile", harga: "Rp3.000.000" },
+        { jenis: "Documentary", harga: "Rp4.000.000" }
       ],
       harga: "",
       bayar: "",
@@ -162,6 +164,26 @@ window.ROVE = {
       sorot: true
     }
   ],
+
+  // Tabel perbandingan: true = centang, false = silang.
+  bandingkan: [
+    { isi: "Syuting dengan kamera, lighting, dan audio", ket: "", standard: true, premium: true },
+    { isi: "2 kru di lokasi", ket: "Area Jakarta", standard: true, premium: true },
+    { isi: "File hasil syuting", ket: "", standard: true, premium: true },
+    { isi: "Konsep dan alur cerita", ket: "Untuk Company Profile dan Documentary", standard: false, premium: true },
+    { isi: "Editing sampai siap tayang", ket: "Event dan Company Profile 2–3 menit, Documentary 5–10 menit", standard: false, premium: true },
+    { isi: "Bonus video pendek", ket: "1 reels, atau trailer 1 menit untuk Documentary", standard: false, premium: true },
+    { isi: "Revisi 2x", ket: "", standard: false, premium: true }
+  ],
+  catatanPaket: "Jumlah hari syuting disepakati di awal. Belum termasuk transport dan penginapan luar Jakarta, sewa lokasi, talent, dan voice over.",
+
+  // Paket editing reels (halaman Production). sorot: true = kartu kuning.
+  editingReels: [
+    { nama: "1 video", harga: "Rp99.000", per: "", hemat: "", bayar: "", sorot: false },
+    { nama: "10 video", harga: "Rp890.000", per: "Rp89.000 per video", hemat: "Hemat Rp100.000", bayar: "", sorot: false },
+    { nama: "15 video", harga: "Rp1.290.000", per: "Rp86.000 per video", hemat: "Hemat Rp195.000", bayar: "", sorot: true }
+  ],
+  catatanReels: "Untuk video sampai 60 detik dari footage kamu. Sudah termasuk subtitle, musik, dan 1x revisi per video.",
 
   /* 6. CONTOH SEBELUM & SESUDAH EDITING (halaman Production, opsional) - */
   // Dua gambar dari frame yang sama: sebelum dan sesudah diedit.

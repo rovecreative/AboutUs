@@ -35,7 +35,7 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" di Beranda | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
 | 6 | Logo klien | Strip "Dipercaya oleh" di Beranda | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
 | 7 | Angka nyata | Halaman About Us | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
-| 8 | Harga paket Standard & Premium (opsional) | Halaman Production | Isi di `paket` → `harga`, contoh `"Mulai Rp 3.500.000"` |
+| 8 | Harga paket Standard, Premium, dan editing reels | Halaman Production | Ubah di `paket` → `tarif`, tabel centang di `bandingkan`, dan reels di `editingReels` |
 | 9 | 1 pasang frame sebelum & sesudah editing | Halaman Production, slider "Lihat bedanya sebelum dan sesudah editing" | Dua gambar dari frame yang sama, ukuran sama (misal 1600×900) |
 | 10 | Link pendaftaran/pembelian | Halaman Academy | Webinar, buku digital, community. Kalau kosong, tombol diarahkan ke WhatsApp |
 | 11 | Email bisnis, channel YouTube (opsional) | Footer | |
