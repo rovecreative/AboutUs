@@ -372,7 +372,13 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
 .ck svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .ck.y{background:var(--y);color:var(--ink)}.ck.n{background:#EDEDF1;color:#6B6B75}
 .fine{margin-top:20px;max-width:720px;font-size:15px;color:var(--mute)}
-#reels{padding-top:0}
+#reels,#foto{padding-top:0}
+.fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
+.fotos figure{margin:0}
+.fotos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r2)}
+.fotos b{display:block;margin-top:14px;font-size:18px;font-weight:600;line-height:1.35}
+.fotos span{display:block;margin-top:2px;font-size:15px;color:var(--mute)}
+@media (max-width:560px){.fotos{grid-template-columns:minmax(0,1fr);gap:28px}}
 .rls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .rl{display:flex;flex-direction:column;padding:clamp(24px,2.6vw,36px);border-radius:var(--r3);border:1px solid var(--ll)}
 .rl.hot{background:var(--y);border-color:var(--y)}

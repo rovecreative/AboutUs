@@ -77,32 +77,12 @@ run(()=>{
   requestAnimationFrame(tick);
 });
 
-/* portfolio (home) */
+/* photos (about page) */
 run(()=>{
-  const works=$("#works"),filters=$("#filters");if(!works||!filters)return;
-  const P=list(R.portofolio).filter(p=>txt(p.judul));
-  if(!P.length){$("#portofolio").hidden=true;$$('a[href$="#portofolio"]').forEach(a=>a.hidden=true);return}
-  works.innerHTML=P.map((p,i)=>{
-    const v=parseVideo(p.video),img=safe(p.gambar)||(v&&v.thumb)||"";
-    const meta=[p.klien,p.tahun].map(txt).filter(Boolean).join(", ");
-    const inner=`${img?`<img src="${esc(img)}" alt="" loading="lazy" decoding="async">`:""}${v?`<span class="play${v.kind==="link"?" go":""}" aria-hidden="true">${ico(v.kind==="link"?"go":"play")}</span>`:""}<span class="cap"><span class="cat">${esc(p.kategori)}</span><span class="ttl">${esc(p.judul)}</span>${meta?`<span class="meta">${esc(meta)}</span>`:""}</span>`;
-    const el=!v?`<div class="work-in">${inner}</div>`
-      :v.kind==="link"?`<a class="work-in" href="${esc(v.src)}" target="_blank" rel="noopener" aria-label="Buka video: ${esc(p.judul)}">${inner}</a>`
-      :`<button class="work-in" type="button" data-i="${i}" aria-label="Putar video: ${esc(p.judul)}">${inner}</button>`;
-    return `<article class="work${img?"":" noimg"}" data-cat="${esc(txt(p.kategori))}">${el}</article>`;
-  }).join("");
-  $$("img",works).forEach(im=>im.addEventListener("error",()=>{const w=im.closest(".work");im.remove();if(w)w.classList.add("noimg")},{once:true}));
-  const cats=["Semua",...new Set(P.map(p=>txt(p.kategori)).filter(Boolean))];
-  filters.innerHTML=cats.length>2?cats.map(c=>`<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="false">${esc(c)}<span class="n">${c==="Semua"?P.length:P.filter(p=>txt(p.kategori)===c).length}</span></button>`).join(""):"";
-  const apply=c=>{
-    const cards=$$(".work",works),shown=cards.filter(w=>c==="Semua"||w.dataset.cat===c);
-    cards.forEach(w=>{w.hidden=!shown.includes(w);w.classList.remove("feat")});
-    if(shown.length===1||shown.length>=3)shown[0].classList.add("feat");
-    $$(".chip",filters).forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.c===c)));
-  };
-  filters.addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)apply(b.dataset.c)});
-  works.addEventListener("click",e=>{const b=e.target.closest("button.work-in");if(!b)return;const p=P[+b.dataset.i],v=parseVideo(p.video);if(v)openPlayer(p,v)});
-  apply("Semua");
+  const box=$("#fotos");if(!box)return;
+  const F=list(R.fotoAbout).filter(f=>txt(f.judul)&&safe(f.gambar));if(!F.length)return;
+  box.innerHTML=F.map(f=>`<figure><img src="${esc(safe(f.gambar))}" alt="${esc(f.judul)}" loading="lazy" decoding="async"><figcaption><b>${esc(f.judul)}</b>${txt(f.deskripsi)?`<span>${esc(f.deskripsi)}</span>`:""}</figcaption></figure>`).join("");
+  $("#foto").hidden=false;
 });
 
 /* showreel */

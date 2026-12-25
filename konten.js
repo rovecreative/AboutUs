@@ -47,70 +47,13 @@ window.ROVE = {
   // Kalau diisi, tombol "Tonton showreel" muncul di layar pembuka.
   showreel: "",
 
-  /* 4. PORTOFOLIO VIDEO (Beranda) ------------------------------------- */
-  // Item pertama tampil paling besar, jadi taruh karya terbaik di atas.
-  // kategori : "Production" atau "Academy"
-  // video    : link YouTube / YouTube Shorts / Vimeo / Google Drive /
-  //            Instagram Reels / TikTok / file .mp4 di folder assets.
-  //            Kosongkan kalau belum ada: kartu tampil sebagai foto biasa.
-  // gambar   : thumbnail (rasio 16:9, misalnya 1280x720 piksel).
-  //            Boleh dikosongkan untuk video YouTube, thumbnail diambil otomatis.
-  // klien, tahun, deskripsi : opsional.
-  portofolio: [
-    {
-      judul: "Di balik layar bersama tim",
-      kategori: "Production",
-      video: "",
-      gambar: "assets/cine3.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: ""
-    },
-    {
-      judul: "Editing",
-      kategori: "Production",
-      video: "",
-      gambar: "assets/edit.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: "Menyusun footage jadi video yang enak ditonton sampai habis."
-    },
-    {
-      judul: "Konten Reels & TikTok",
-      kategori: "Production",
-      video: "",
-      gambar: "assets/content.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: "Video pendek dengan hook yang menahan penonton sejak detik pertama."
-    },
-    {
-      judul: "Sesi pengambilan gambar",
-      kategori: "Production",
-      video: "",
-      gambar: "assets/cine2.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: ""
-    },
-    {
-      judul: "Webinar Siap Ngonten",
-      kategori: "Academy",
-      video: "",
-      gambar: "assets/edu.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: "Berbagi cara bikin konten bersama komunitas kreator."
-    },
-    {
-      judul: "Produksi konten di studio",
-      kategori: "Production",
-      video: "",
-      gambar: "assets/hero.jpg",
-      klien: "",
-      tahun: "",
-      deskripsi: "Persiapan syuting dengan lighting studio dan kamera."
-    }
+  /* 4. FOTO KEGIATAN (halaman About Us) ------------------------------- */
+  // gambar: file di folder assets. deskripsi: opsional.
+  fotoAbout: [
+    { judul: "Di balik layar bersama tim", gambar: "assets/cine3.jpg", deskripsi: "" },
+    { judul: "Editing", gambar: "assets/edit.jpg", deskripsi: "Menyusun footage jadi video yang enak ditonton sampai habis." },
+    { judul: "Sesi pengambilan gambar", gambar: "assets/cine2.jpg", deskripsi: "" },
+    { judul: "Produksi konten di studio", gambar: "assets/hero.jpg", deskripsi: "Persiapan syuting dengan lighting studio dan kamera." }
   ],
 
   /* VIDEO YANG BISA DIPUTAR LANGSUNG DI HALAMAN -------------------------- */

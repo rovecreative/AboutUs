@@ -29,9 +29,9 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | No | Materi | Tampil di | Catatan |
 |---|---|---|---|
 | 1 | **Showreel 60–90 detik** | Tombol "Tonton showreel" di Beranda | Upload ke YouTube (boleh *Unlisted*), isi di `showreel` |
-| 2 | **6–9 video portofolio terbaik** | Portofolio di Beranda | Kategori Production atau Academy. Taruh yang terbaik paling atas, karena item pertama tampil paling besar |
-| 3 | Thumbnail tiap video | Kartu portofolio | 1280×720 px, JPG, di bawah 300 KB. Boleh dikosongkan untuk video YouTube (diambil otomatis) |
-| 4 | Nama klien & tahun proyek | Kartu portofolio | Hanya kalau klien mengizinkan |
+| 2 | **Video hasil produksi** | Halaman Production, "Hasil produksi kami" | Isi di `videoProduction`. Taruh yang terbaik paling atas, karena video pertama tampil paling besar |
+| 3 | Thumbnail tiap video | Kartu video | 1280×720 px, JPG, di bawah 300 KB. Boleh dikosongkan untuk video YouTube (diambil otomatis) |
+| 4 | Foto kegiatan | Halaman About Us | Isi di `fotoAbout`: judul, gambar, dan deskripsi (opsional) |
 | 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" di Beranda | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
 | 6 | Logo klien | Strip "Dipercaya oleh" di Beranda | PNG latar transparan, tinggi sekitar 100 px. Tanpa logo pun bisa, cukup nama |
 | 7 | Angka nyata | Halaman About Us | Contoh: jumlah video diproduksi, klien, peserta kelas. Jangan dikira-kira |
@@ -64,11 +64,8 @@ Video yang diklik diputar di jendela pemutar di halaman yang sama. Di bawah pemu
 ```js
 {
   judul: "Aftermovie Seminar Nasional 2026",
-  kategori: "Production",
   video: "https://youtu.be/XXXXXXXXXXX",
   gambar: "assets/portofolio/aftermovie-seminar.jpg",
-  klien: "Universitas Contoh",
-  tahun: "2026",
   deskripsi: "Aftermovie 2 menit, multi-kamera, sudah diedit."
 },
 ```
@@ -164,7 +161,6 @@ Buka filenya di GitHub, tekan **Ctrl+F** untuk mencari kalimatnya, ubah, lalu **
 
 - Cek ulang FAQ, isi paket, dan program Academy. Semuanya masih draf awal, sesuaikan dengan cara kerja Rove yang sebenarnya.
 - Tampilkan karya dan logo klien hanya yang sudah diizinkan.
-- Foto portofolio yang sekarang adalah foto dari profil perusahaan. Ganti dengan thumbnail video asli begitu link videonya siap.
 
 ---
 
@@ -178,7 +174,7 @@ Hampir selalu karena salah ketik di `konten.js`. Yang paling sering:
 
 Cara cepat memperbaiki: buka `konten.js` di GitHub → klik **History** → buka perubahan terakhir untuk melihat apa yang berubah, lalu perbaiki atau kembalikan.
 
-Selama `konten.js` error, bagian utama website (layar pembuka, tentang, cara kerja, kontak, tombol WhatsApp) tetap tampil. Portofolio dan FAQ disembunyikan, sedangkan kartu paket dan program Academy diganti ajakan bertanya lewat WhatsApp, sampai filenya diperbaiki.
+Selama `konten.js` error, bagian utama website (layar pembuka, tentang, cara kerja, kontak, tombol WhatsApp) tetap tampil. Foto About Us dan FAQ disembunyikan, sedangkan kartu paket dan program Academy diganti ajakan bertanya lewat WhatsApp, sampai filenya diperbaiki.
 
 ---
 
