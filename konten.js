@@ -110,25 +110,22 @@ window.ROVE = {
     }
   ],
 
-  // Tabel perbandingan: true = centang, false = silang.
+  // Tabel perbandingan: true = centang, false = silang, teks (misal "2x") = tampil apa adanya.
   bandingkan: [
-    { isi: "Kamera dan gimbal", ket: "", standard: true, premium: true },
-    { isi: "Editing sampai siap tayang", ket: "Event dan Company Profile 2–3 menit, Documentary 5–10 menit", standard: true, premium: true },
-    { isi: "2 kru di lokasi", ket: "Area Jakarta", standard: true, premium: true },
-    { isi: "File hasil syuting", ket: "", standard: true, premium: true },
-    { isi: "Drone", ket: "Selama lokasi dan cuaca mengizinkan", standard: false, premium: true },
-    { isi: "Lighting dan audio", ket: "", standard: false, premium: true },
-    { isi: "Konsep dan alur cerita", ket: "Untuk Company Profile dan Documentary", standard: false, premium: true },
-    { isi: "Bonus video pendek", ket: "1 reels, atau trailer 1 menit untuk Documentary", standard: false, premium: true },
-    { isi: "Revisi 2x", ket: "", standard: false, premium: true }
+    { isi: "Peralatan lengkap", ket: "", standard: false, premium: true },
+    { isi: "Editing", ket: "", standard: true, premium: true },
+    { isi: "Video high quality", ket: "", standard: true, premium: true },
+    { isi: "Konsep dan alur cerita", ket: "", standard: false, premium: true },
+    { isi: "Bonus", ket: "", standard: false, premium: true },
+    { isi: "Revisi", ket: "", standard: "2x", premium: "4x" }
   ],
   catatanPaket: "Jumlah hari syuting disepakati di awal. Belum termasuk transport dan penginapan luar Jakarta, sewa lokasi, talent, dan voice over.",
 
   // Paket editing reels (halaman Production). sorot: true = kartu kuning.
   editingReels: [
     { nama: "1 video", harga: "Rp99.000", per: "", hemat: "", bayar: "", sorot: false },
-    { nama: "10 video", harga: "Rp890.000", per: "Rp89.000 per video", hemat: "Hemat Rp100.000", bayar: "", sorot: false },
-    { nama: "15 video", harga: "Rp1.290.000", per: "Rp86.000 per video", hemat: "Hemat Rp195.000", bayar: "", sorot: true }
+    { nama: "10 video", harga: "Rp890.000", per: "", hemat: "", bayar: "", sorot: false },
+    { nama: "15 video", harga: "Rp1.290.000", per: "", hemat: "", bayar: "", sorot: true }
   ],
   catatanReels: "Untuk video sampai 60 detik dari footage kamu. Sudah termasuk subtitle, musik, dan 1x revisi per video.",
 

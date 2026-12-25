@@ -371,6 +371,8 @@ dialog.player::backdrop{background:rgba(0,0,0,.84);-webkit-backdrop-filter:blur(
 .ck{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;vertical-align:middle}
 .ck svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .ck.y{background:var(--y);color:var(--ink)}.ck.n{background:#EDEDF1;color:#6B6B75}
+.cv{font-size:18px;font-weight:700}
+.rl .rp+.btn{margin-top:28px}
 .fine{margin-top:20px;max-width:720px;font-size:15px;color:var(--mute)}
 #reels,#foto{padding-top:0}
 .fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
