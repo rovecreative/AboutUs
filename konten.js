@@ -135,8 +135,8 @@ window.ROVE = {
   paket: [
     {
       nama: "Standard",
-      ringkas: "Kamera + gimbal, sudah diedit",
-      deskripsi: "Direkam dengan kamera dan gimbal, lalu diedit jadi video yang siap tayang.",
+      ringkas: "",
+      deskripsi: "",
       poin: [],
       tarif: [
         { jenis: "Event (1 hari)", harga: "Rp1.000.000" },
@@ -150,8 +150,8 @@ window.ROVE = {
     },
     {
       nama: "Premium",
-      ringkas: "Kamera + gimbal + drone, sudah diedit",
-      deskripsi: "Semua yang ada di Standard, ditambah gambar udara dari drone dan konsep cerita.",
+      ringkas: "",
+      deskripsi: "",
       poin: [],
       tarif: [
         { jenis: "Event (1 hari)", harga: "Rp2.500.000" },
