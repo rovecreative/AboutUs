@@ -66,7 +66,7 @@ window.ROVE = {
   videoProduction: [
     { judul: "Intro Men's Fashion Week Universitas Terbuka", video: "https://youtu.be/kB9FeWqexF8", gambar: "assets/video/mfw-ut-tenun-baduy.jpg", deskripsi: "" },
     { judul: "Melangkah Tanpa Arah", video: "https://youtu.be/vW5qn7Reoe8", gambar: "https://i.ytimg.com/vi/vW5qn7Reoe8/maxresdefault.jpg", deskripsi: "Keselamatan Tunanetra Terabaikan" },
-    { judul: "Ukuran Asli Peta Dunia", video: "https://youtube.com/shorts/Ypk4_1mCUog", gambar: "https://i.ytimg.com/vi/Ypk4_1mCUog/oardefault.jpg", deskripsi: "Editing video untuk The Conversation Indonesia" },
+    { judul: "Ukuran Asli Peta Dunia", video: "https://youtube.com/shorts/Ypk4_1mCUog", gambar: "https://i.ytimg.com/vi/Ypk4_1mCUog/oardefault.jpg", deskripsi: "" },
     // { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
   ],
   videoAcademy: [
