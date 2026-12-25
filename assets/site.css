@@ -486,4 +486,6 @@ dialog.order::backdrop{background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(3p
 .vid figcaption span{color:#55555E;font-size:15px}
 .band:not(.light) .vid figcaption span{color:rgba(255,255,255,.7)}
 @media (max-width:960px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:601px){.vids.duo{grid-template-columns:minmax(0,1.7778fr) minmax(0,.5625fr)}.vids.duo .vid.feat{grid-column:auto}.vids.duo .vid.tall .vid-frame{max-height:none}}
+@media (max-width:600px){.vids.duo{gap:32px}.vids.duo .vid.tall .vid-frame{max-height:none;width:min(100%,300px);margin:0}}
 @media (max-width:600px){.vids{grid-template-columns:minmax(0,1fr)}.vid-btn{width:60px;height:60px}.vid.feat .vid-btn{width:72px;height:72px}}

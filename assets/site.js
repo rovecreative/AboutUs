@@ -107,6 +107,7 @@ run(()=>{
   const box=$("#vids");if(!box)return;
   const key=box.dataset.list,V=list(R[key]).map(x=>({x,v:parseVideo(x.video)})).filter(o=>o.v&&o.v.kind!=="link");
   if(!V.length)return;
+  box.classList.toggle("duo",V.length===2&&!V[0].v.tall&&!!V[1].v.tall);
   box.innerHTML=V.map(({x,v},i)=>{
     const poster=safe(x.gambar)||v.thumb||"";
     return `<figure class="vid${i===0?" feat":""}${v.tall?" tall":""}" data-i="${i}">
