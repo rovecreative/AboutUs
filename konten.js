@@ -182,6 +182,7 @@ window.ROVE = {
   klien: [
     // { nama: "Nama Klien", logo: "assets/klien/nama-klien.png" },  // logo opsional (PNG transparan)
     { nama: "Universitas Terbuka", logo: "assets/klien/universitas-terbuka.png" },
+    { nama: "The Conversation", logo: "assets/klien/the-conversation.png" },
   ],
   testimoni: [
     // { kutipan: "Tulis ucapan klien di sini.", nama: "Nama Klien", peran: "Jabatan, Perusahaan" },
