@@ -84,7 +84,7 @@ Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus
 ```js
 {
   nama: "Premium",
-  ringkas: "Syuting + editing",
+  ringkas: "Kamera + gimbal + drone, sudah diedit",
   deskripsi: "Untuk kamu yang ingin terima beres: video sudah diedit dan siap tayang.",
   poin: [
     "Semua yang ada di paket Standard",
@@ -97,7 +97,7 @@ Kategori harus salah satu dari: `"Production"` atau `"Academy"` (penulisan harus
 },
 ```
 
-Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (syuting + editing). Bisa info jadwal dan harganya?"*
+Tombol setiap paket membuka WhatsApp dengan pesan *"Halo Rove Creative! Saya tertarik dengan paket Production Premium (kamera + gimbal + drone, sudah diedit). Bisa info jadwal dan harganya?"*
 
 **Program Academy** (halaman Academy) ada di bagian `academy`: Webinar, Buku Digital, dan Community. Isi `link` dengan halaman pendaftaran atau pembelian; kalau kosong, tombolnya membuka WhatsApp.
 

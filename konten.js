@@ -135,8 +135,8 @@ window.ROVE = {
   paket: [
     {
       nama: "Standard",
-      ringkas: "Syuting saja",
-      deskripsi: "Untuk kamu yang butuh hasil syuting yang rapi dan sudah punya editor sendiri.",
+      ringkas: "Kamera + gimbal, sudah diedit",
+      deskripsi: "Direkam dengan kamera dan gimbal, lalu diedit jadi video yang siap tayang.",
       poin: [],
       tarif: [
         { jenis: "Event (1 hari)", harga: "Rp1.000.000" },
@@ -150,8 +150,8 @@ window.ROVE = {
     },
     {
       nama: "Premium",
-      ringkas: "Syuting + editing",
-      deskripsi: "Untuk kamu yang ingin terima beres: video sudah diedit dan siap tayang.",
+      ringkas: "Kamera + gimbal + drone, sudah diedit",
+      deskripsi: "Semua yang ada di Standard, ditambah gambar udara dari drone dan konsep cerita.",
       poin: [],
       tarif: [
         { jenis: "Event (1 hari)", harga: "Rp2.500.000" },
@@ -167,11 +167,13 @@ window.ROVE = {
 
   // Tabel perbandingan: true = centang, false = silang.
   bandingkan: [
-    { isi: "Syuting dengan kamera, lighting, dan audio", ket: "", standard: true, premium: true },
+    { isi: "Kamera dan gimbal", ket: "", standard: true, premium: true },
+    { isi: "Editing sampai siap tayang", ket: "Event dan Company Profile 2–3 menit, Documentary 5–10 menit", standard: true, premium: true },
     { isi: "2 kru di lokasi", ket: "Area Jakarta", standard: true, premium: true },
     { isi: "File hasil syuting", ket: "", standard: true, premium: true },
+    { isi: "Drone", ket: "Selama lokasi dan cuaca mengizinkan", standard: false, premium: true },
+    { isi: "Lighting dan audio", ket: "", standard: false, premium: true },
     { isi: "Konsep dan alur cerita", ket: "Untuk Company Profile dan Documentary", standard: false, premium: true },
-    { isi: "Editing sampai siap tayang", ket: "Event dan Company Profile 2–3 menit, Documentary 5–10 menit", standard: false, premium: true },
     { isi: "Bonus video pendek", ket: "1 reels, atau trailer 1 menit untuk Documentary", standard: false, premium: true },
     { isi: "Revisi 2x", ket: "", standard: false, premium: true }
   ],
