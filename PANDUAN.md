@@ -29,7 +29,7 @@ Urut dari yang paling berpengaruh untuk menarik klien:
 | No | Materi | Tampil di | Catatan |
 |---|---|---|---|
 | 1 | **Showreel 60–90 detik** | Tombol "Tonton showreel" di Beranda | Upload ke YouTube (boleh *Unlisted*), isi di `showreel` |
-| 2 | **Video hasil produksi** | Halaman Production, "Hasil produksi kami" | Isi di `videoProduction`. Taruh yang terbaik paling atas, karena video pertama tampil paling besar |
+| 2 | **Video hasil produksi** | Halaman Production, "Hasil produksi kami" | Isi di `videoProduction`. Landscape dan portrait otomatis dipisah. Judul disembunyikan lewat `judulVideo: false` |
 | 3 | Thumbnail tiap video | Kartu video | 1280×720 px, JPG, di bawah 300 KB. Boleh dikosongkan untuk video YouTube (diambil otomatis) |
 | 4 | Foto kegiatan | Halaman About Us | Isi di `fotoAbout`: judul, gambar, dan deskripsi (opsional) |
 | 5 | **2–3 testimoni klien** | Bagian "Kata klien kami" di Beranda | Kutipan asli + nama + jabatan/perusahaan, dengan izin |
