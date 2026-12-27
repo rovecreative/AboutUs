@@ -112,7 +112,7 @@ window.ROVE = {
 
   // Tabel perbandingan: true = centang, false = silang, teks (misal "2x") = tampil apa adanya.
   bandingkan: [
-    { isi: "Peralatan lengkap", ket: "", standard: false, premium: true },
+    { isi: "Peralatan lengkap", ket: "", standard: true, premium: true },
     { isi: "Editing", ket: "", standard: true, premium: true },
     { isi: "Video high quality", ket: "", standard: true, premium: true },
     { isi: "Konsep dan alur cerita", ket: "", standard: false, premium: true },
