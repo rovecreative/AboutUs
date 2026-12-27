@@ -118,7 +118,7 @@ run(()=>{
     </figure>`;
   };
   const all=V.map((o,i)=>({t:!!o.v.tall,h:card(o,i)})),lands=all.filter(o=>!o.t),ports=all.filter(o=>o.t);
-  box.innerHTML=(lands.length?`<div class="lands${lands.length===1?" one":""}">${lands.map(o=>o.h).join("")}</div>`:"")+(ports.length?`<div class="ports" tabindex="0" role="group" aria-label="Video portrait">${ports.map(o=>o.h).join("")}</div>`:"");
+  box.innerHTML=(lands.length?`<div class="lands${lands.length===1?" one":""}">${lands.map(o=>o.h).join("")}</div>`:"")+(ports.length?`<div class="ports" style="--n:${Math.min(6,Math.max(4,ports.length))}" tabindex="0" role="group" aria-label="Video portrait">${ports.map(o=>o.h).join("")}</div>`:"");
   $$(".vid-play",box).forEach(b=>b.addEventListener("click",()=>{
     const fig=b.closest(".vid"),{x,v}=V[+fig.dataset.i];
     $$(".vid video",box).forEach(el=>el.pause());

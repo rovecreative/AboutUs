@@ -74,6 +74,7 @@ window.ROVE = {
     { judul: "Tiga efek Capcut yang bikin videomu lebih aesthetic", video: "https://www.youtube.com/shorts/qFD0slnpxhw", gambar: "https://i.ytimg.com/vi/qFD0slnpxhw/oar2.jpg", deskripsi: "" },
     { judul: "Alur Film", video: "https://www.youtube.com/shorts/PuICDOlHOqo", gambar: "https://i.ytimg.com/vi/PuICDOlHOqo/oar2.jpg", deskripsi: "" },
     { judul: "Pimple Patch", video: "https://www.youtube.com/shorts/_dilOpO-SG8", gambar: "https://i.ytimg.com/vi/_dilOpO-SG8/oar2.jpg", deskripsi: "" },
+    { judul: "Editing Motion Graphic", video: "https://www.youtube.com/shorts/1CA5fNNshmU", gambar: "https://i.ytimg.com/vi/1CA5fNNshmU/oar2.jpg", deskripsi: "" },
     // { judul: "Podcast Kopi Senja Eps. 1", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "Podcast 2 kamera di studio." },
   ],
   videoAcademy: [

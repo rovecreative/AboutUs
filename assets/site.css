@@ -470,7 +470,7 @@ dialog.order::backdrop{background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(3p
 .vids{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(36px,4.5vw,64px)}
 .lands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .lands.one{grid-template-columns:minmax(0,1fr)}
-.ports{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.ports{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:18px}
 .vid{margin:0;min-width:0;display:flex;flex-direction:column;gap:12px}
 .vid-frame{position:relative;aspect-ratio:16/9;border-radius:var(--r2);overflow:hidden;background:#111}
 .vid.tall .vid-frame{aspect-ratio:9/16;border-radius:18px;box-shadow:0 0 0 1px var(--ll)}
@@ -482,7 +482,7 @@ dialog.order::backdrop{background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(3p
 .vid-btn{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--y);color:#000;display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .2s}
 .vid-btn svg{width:30px;height:30px;margin-left:4px}
 .vid.tall .vid-btn{width:56px;height:56px}.vid.tall .vid-btn svg{width:24px;height:24px;margin-left:3px}
-@media (max-width:900px){.ports{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(56vw,230px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--pad)*-1);padding:2px var(--pad) 14px;scroll-padding:0 var(--pad);-webkit-overflow-scrolling:touch}.ports .vid{scroll-snap-align:start}}
+@media (max-width:1000px){.ports{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(56vw,230px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--pad)*-1);padding:2px var(--pad) 14px;scroll-padding:0 var(--pad);-webkit-overflow-scrolling:touch}.ports .vid{scroll-snap-align:start}}
 @media (max-width:600px){.lands{grid-template-columns:minmax(0,1fr)}.vid-btn{width:60px;height:60px}}
 .vid-play:hover .vid-btn{transform:translate(-50%,-50%) scale(1.06)}
 .vid-play:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
