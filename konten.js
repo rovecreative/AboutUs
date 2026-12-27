@@ -69,7 +69,7 @@ window.ROVE = {
   videoProduction: [
     { judul: "Intro Men's Fashion Week Universitas Terbuka", video: "https://youtu.be/kB9FeWqexF8", gambar: "assets/video/mfw-ut-tenun-baduy.jpg", deskripsi: "" },
     { judul: "Melangkah Tanpa Arah\nKeselamatan Tunanetra Terabaikan", video: "https://youtu.be/vW5qn7Reoe8", gambar: "https://i.ytimg.com/vi/vW5qn7Reoe8/maxresdefault.jpg", deskripsi: "" },
-    { judul: "Ukuran Asli Peta Dunia", video: "https://youtube.com/shorts/Ypk4_1mCUog", gambar: "https://i.ytimg.com/vi/Ypk4_1mCUog/oardefault.jpg", deskripsi: "" },
+    { judul: "Ukuran Asli Peta Dunia", video: "https://youtube.com/shorts/Ypk4_1mCUog", gambar: "https://i.ytimg.com/vi/Ypk4_1mCUog/oar2.jpg", deskripsi: "" },
     { judul: "Sensor Film", video: "https://www.youtube.com/shorts/HnAUcgTfKgY", gambar: "https://i.ytimg.com/vi/HnAUcgTfKgY/oar2.jpg", deskripsi: "" },
     { judul: "Tiga efek Capcut yang bikin videomu lebih aesthetic", video: "https://www.youtube.com/shorts/qFD0slnpxhw", gambar: "https://i.ytimg.com/vi/qFD0slnpxhw/oar2.jpg", deskripsi: "" },
     { judul: "Alur Film", video: "https://www.youtube.com/shorts/PuICDOlHOqo", gambar: "https://i.ytimg.com/vi/PuICDOlHOqo/oar2.jpg", deskripsi: "" },

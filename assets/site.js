@@ -126,7 +126,14 @@ run(()=>{
       ?`<video src="${esc(v.src)}" controls autoplay playsinline></video>`
       :`<iframe src="${esc(v.src)}" title="${esc(x.judul||"Video Rove Creative")}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
   }));
-  $$(".vid img",box).forEach(im=>im.addEventListener("error",()=>im.remove(),{once:true}));
+  /* YouTube answers a missing cover with a grey 120px placeholder: use the standard cover then */
+  $$(".vid img",box).forEach(im=>{
+    const alt=V[+im.closest(".vid").dataset.i].v.thumb||"";
+    const swap=()=>{if(alt&&im.src!==alt)im.src=alt;else im.remove()};
+    const check=()=>{if(im.naturalWidth===120&&im.src!==alt)swap()};
+    im.addEventListener("error",swap);im.addEventListener("load",check);
+    if(im.complete&&im.naturalWidth)check();
+  });
   box.closest("section").hidden=false;
 });
 
