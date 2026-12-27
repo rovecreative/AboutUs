@@ -112,6 +112,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .clients .wrap{text-align:center}
 .clients ul{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:32px 72px;margin-top:clamp(28px,3.5vw,44px)}
 .clients img{height:clamp(120px,13vw,168px);width:auto;display:block}
+.clients .btn{margin-top:clamp(36px,4vw,52px)}
 .clients span{font-weight:600;font-size:20px;color:var(--ink)}
 
 /* portfolio: the reel */
