@@ -242,7 +242,7 @@ export function clapper() {
     const line = (x1, y1, x2, y2) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); };
     const t = (s, x, y, f) => { c.font = f; c.fillText(s, x, y); }, L = '600 38px Poppins, sans-serif', B = '700 128px Poppins, sans-serif';
     c.strokeRect(24, 24, w - 48, h - 48); [330, 620, 830].forEach(y => line(24, y, w - 24, y)); [500, 980].forEach(x => line(x, 330, x, 620)); line(840, 620, 840, h - 24);
-    c.drawImage(IMG.logo, 60, 56, 480, 242); c.textAlign = 'right'; t('Production house', w - 64, 158, '600 58px Poppins, sans-serif'); t('Jakarta', w - 64, 234, '600 58px Poppins, sans-serif'); c.textAlign = 'left';
+    c.drawImage(IMG.logo, 60, 56, 480, 242); c.textAlign = 'right'; t('Studio kreatif', w - 64, 158, '600 58px Poppins, sans-serif'); t('Jakarta', w - 64, 234, '600 58px Poppins, sans-serif'); c.textAlign = 'left';
     [['Roll', 'A01', 56], ['Scene', '24', 532], ['Take', '1', 1012]].forEach(([a, v, x]) => { t(a, x, 392, L); c.fillStyle = '#FFCD2E'; t(v, x, 560, B); c.fillStyle = '#f3f1ec'; });
     t('Director', 56, 682, L); t('Rove Creative', 56, 778, '600 74px Poppins, sans-serif'); t('Camera', 872, 682, L); t('A', 872, 778, '600 74px Poppins, sans-serif');
     t('Capture. Create. Empower.', 56, 934, '600 50px Poppins, sans-serif'); t('24 fps', 872, 934, '600 58px Poppins, sans-serif');

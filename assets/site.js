@@ -286,7 +286,7 @@ run(()=>{
 run(()=>{
   const S=["instagram","tiktok","youtube"].map(k=>safe(R[k])).filter(Boolean);
   const base="https://rovecreative.id/";
-  const ld={"@context":"https://schema.org","@type":"ProfessionalService","name":"Rove Creative","description":"Production house dan studio kreatif di Jakarta: paket produksi video Standard dan Premium, serta Rove Academy (webinar, buku digital, dan komunitas).","url":base,"telephone":"+"+WA,"image":base+"assets/og.jpg","logo":base+"assets/logo.png","address":{"@type":"PostalAddress","addressLocality":txt(R.kota)||D.kota,"addressCountry":"ID"},"sameAs":S};
+  const ld={"@context":"https://schema.org","@type":"ProfessionalService","name":"Rove Creative","description":"Rove Creative adalah studio kreatif di Jakarta: produksi video event, company profile, dan documentary, editing reels, serta Rove Academy untuk webinar, buku digital, dan komunitas.","url":base,"telephone":"+"+WA,"image":base+"assets/og.jpg","logo":base+"assets/logo.png","address":{"@type":"PostalAddress","addressLocality":txt(R.kota)||D.kota,"addressCountry":"ID"},"sameAs":S};
   const sc=document.createElement("script");sc.type="application/ld+json";sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);
 });
 

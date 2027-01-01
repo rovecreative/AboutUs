@@ -4,7 +4,7 @@
    <div class="m3d" data-model="kamera">               : satu model yang berputar saat halaman digulir.
    Ubah urutan model di data-scenes; gerak kamera tiap model ada di SHOTS. */
 import * as T from './lib/three.js';
-import { MODELS, loadImages } from './models.js';
+import { MODELS, loadImages } from './models.js?v=202701020240';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, small = Math.min(screen.width, innerWidth) < 760;
 const FOV = 26, HALF = Math.tan(FOV * Math.PI / 360), PI = Math.PI;

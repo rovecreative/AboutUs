@@ -1,6 +1,6 @@
 # Rove Creative
 
-Website company profile **Rove Creative**, production house & studio kreatif di Jakarta.
+Website company profile **Rove Creative**, studio kreatif di Jakarta (produksi video, editing, dan academy).
 **Capture. Create. Empower.**
 
 🌐 Live: https://rovecreative.id (alamat lama rovecreative.github.io/AboutUs otomatis dialihkan ke sini)
