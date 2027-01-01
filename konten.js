@@ -129,11 +129,11 @@ window.ROVE = {
   ],
   catatanPaket: "Jumlah hari syuting disepakati di awal. Belum termasuk transport dan penginapan luar Jakarta, sewa lokasi, talent, dan voice over.",
 
-  // Paket editing reels (halaman Production). sorot: true = kartu kuning.
+  // Paket editing reels (halaman Production). sorot: true = terpilih lebih dulu.
   editingReels: [
-    { nama: "1 video", harga: "Rp99.000", per: "", hemat: "", bayar: "", sorot: false },
+    { nama: "1 video", harga: "Rp99.000", per: "", hemat: "", bayar: "", sorot: true },
     { nama: "10 video", harga: "Rp890.000", per: "", hemat: "", bayar: "", sorot: false },
-    { nama: "15 video", harga: "Rp1.290.000", per: "", hemat: "", bayar: "", sorot: true }
+    { nama: "15 video", harga: "Rp1.290.000", per: "", hemat: "", bayar: "", sorot: false }
   ],
   catatanReels: "Untuk video sampai 60 detik dari footage kamu. Sudah termasuk subtitle, musik, dan 1x revisi per video.",
 

@@ -169,7 +169,14 @@ run(()=>{
 run(()=>{
   const box=$("#reelsList");if(!box)return;
   const E=list(R.editingReels).filter(e=>txt(e.nama)&&txt(e.harga));if(!E.length)return;
-  box.innerHTML=E.map(e=>`<article class="rl${e.sorot?" hot":""}"><h3>${esc(e.nama)}</h3><p class="rp">${esc(e.harga)}</p>${txt(e.per)||txt(e.hemat)?`<p class="rd">${[txt(e.per),txt(e.hemat)].filter(Boolean).map(esc).join("<br>")}</p>`:""}<a class="btn btn-k" href="https://wa.me/${WA}" data-wa="${esc(`Halo Rove Creative! Saya mau pesan editing reels ${txt(e.nama)} (${txt(e.harga)}).`)}" data-order="${esc("Editing Reels "+txt(e.nama))}" data-harga="${esc(txt(e.harga))}" data-go="${esc(safe(e.bayar))}">${ico("wa")}Pesan ${esc(e.nama)}</a></article>`).join("");
+  const first=Math.max(0,E.findIndex(e=>e.sorot===true));
+  box.innerHTML=`<fieldset><legend class="sr">Pilih jumlah video</legend>${E.map((e,i)=>`<label class="rl"><input type="radio" name="reels" value="${i}"${i===first?" checked":""}><span class="rn">${esc(e.nama)}${[txt(e.per),txt(e.hemat)].filter(Boolean).map(t=>`<small>${esc(t)}</small>`).join("")}</span><span class="rp">${esc(e.harga)}</span></label>`).join("")}</fieldset><a class="btn btn-k" href="https://wa.me/${WA}" data-wa data-order="Editing Reels">${ico("wa")}<span></span></a>`;
+  const b=$(".btn",box),pick=()=>{
+    const e=E[+$("input:checked",box).value],n=txt(e.nama),h=txt(e.harga);
+    Object.assign(b.dataset,{wa:`Halo Rove Creative! Saya mau pesan editing reels ${n} (${h}).`,order:"Editing Reels "+n,harga:h,go:safe(e.bayar)});
+    $("span",b).textContent="Pesan "+n;bindWa(box);
+  };
+  box.addEventListener("change",pick);pick();
   if(txt(R.catatanReels))$("#reelsNote").textContent=txt(R.catatanReels);
   $("#reels").hidden=false;
 });
