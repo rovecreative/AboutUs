@@ -1,5 +1,6 @@
 /* Panggung 3D Rove.
    <div class="journey" data-scenes="logo,kamera,..."> : perjalanan scroll satu layar penuh, model bersambung.
+   <div class="journey mini"><div class="tv"><div class="view"> : perjalanan yang sama di layar kecil (About Us).
    <div class="m3d" data-model="kamera">               : satu model yang berputar saat halaman digulir.
    Ubah urutan model di data-scenes; gerak kamera tiap model ada di SHOTS. */
 import * as T from './lib/three.js';
@@ -57,7 +58,8 @@ function bake(src) {
 
 class Stage {
   constructor(el, ids, journey) {
-    this.el = el; this.journey = journey; this.view = journey ? el.firstElementChild : el;
+    this.el = el; this.journey = journey; this.view = journey ? el.querySelector('.view') : el;
+    this.mini = journey && el.classList.contains('mini'); this.pin = this.mini ? this.view.parentElement : this.view; this.bar = el.querySelector('.prog i'); this.up = journey && !this.mini ? 26 : 0;
     const R = this.R = new T.WebGLRenderer({ antialias: true, alpha: !journey, powerPreference: 'high-performance' });
     R.setPixelRatio(Math.min(devicePixelRatio, small ? 1.75 : 2)); R.toneMapping = T.NeutralToneMapping; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap; R.autoClear = false;
     this.view.prepend(R.domElement); this.intro = journey && el.querySelector('.intro');
@@ -67,7 +69,7 @@ class Stage {
     this.cam = new T.PerspectiveCamera(FOV, 1, 0.05, 90); this.buf = [];
     let s = 0; this.acts = ids.map((id, i) => { const shot = SHOTS[id], a = { id, i, shot, def: MODELS.find(m => m.id === id), s }; a.len = shot.len || 1; a.cap = el.querySelector(`[data-cap="${id}"]`); a.e = s + a.len; const slide = shot.out === 'slide' && i < ids.length - 1; a.slide = slide; s = a.e - (slide ? 1 : 0); return a; });
     this.total = this.acts.at(-1).e;
-    if (journey) el.style.height = `calc(${this.total + 1} * var(--vh3))`;
+    if (journey && !this.mini) el.style.height = `calc(${this.total + 1} * var(--vh3))`;
     this.pos = -1; this.mx = this.my = this.tx = this.ty = 0; this.time = 0;
     this.size(); addEventListener('resize', () => this.size());
     if (!reduce && matchMedia('(pointer:fine)').matches) addEventListener('pointermove', e => { this.tx = e.clientX / innerWidth - 0.5; this.ty = e.clientY / innerHeight - 0.5; });
@@ -76,7 +78,8 @@ class Stage {
   }
   size() {
     const w = this.view.clientWidth, h = this.view.clientHeight; if (!w || (w === this.w && h === this.h)) return;
-    this.w = w; this.h = h;
+    this.w = w; this.h = h; this.step = this.mini ? h * 0.8 : h;
+    if (this.mini) { this.free = h * 0.74; const H = this.pin.offsetHeight; this.pin.style.setProperty('--tv', H + 'px'); this.el.style.height = Math.round(this.total * this.step + H) + 'px'; }
     /* ruang kosong untuk logo di antara menu dan judul pembuka */
     if (this.intro) { const free = this.intro.offsetTop - 73; this.free = Math.max(120, free); this.lift = h / 2 - 73 - free / 2; }
     this.R.setSize(w, h, false); this.acts?.forEach(a => a.model && this.path(a));
@@ -95,7 +98,7 @@ class Stage {
     const night = a.def.ground === '#0B0B0C', f = new T.Mesh(new T.PlaneGeometry(60, 60).rotateX(-PI / 2), new T.ShadowMaterial({ opacity: night ? 0.6 : 0.26 })); f.receiveShadow = true; sc.add(f);
     a.ground = new T.Color(a.def.ground); this.path(a); this.R.compile(sc, this.cam); return a;
   }
-  path(a) { const asp = this.w / this.h; let D = a.ball.radius / (HALF * Math.min(asp, 1) * (this.journey ? (asp < 1 ? 1.02 : 0.92) : 0.9)) / Math.min(a.def.fit, 1.05); a.beside = asp > (a.id === 'kamera' ? 1.1 : 1.4); a.cap?.classList.toggle('side', a.beside); if (this.journey && a.cap && !a.beside && asp > 1) D *= 1.15; a.keys = a.shot.keys && (this.journey || a.shot.len === undefined) ? a.shot.keys(a.src, D, a.ball.center, this) : turn(D, a.ball.center, a.def.view[0], a.def.view[1]); }
+  path(a) { const asp = this.w / this.h; let D = a.ball.radius / (HALF * Math.min(asp, 1) * (this.journey ? (asp < 1 ? 1.02 : 0.92) : 0.9)) / Math.min(a.def.fit, 1.05); a.beside = asp > (a.id === 'kamera' ? 1.1 : 1.4); a.cap?.classList.toggle('side', a.beside); if (this.journey && a.cap && !a.beside && (asp > 1 || this.mini)) D *= 1.15; a.keys = a.shot.keys && (this.journey || a.shot.len === undefined) ? a.shot.keys(a.src, D, a.ball.center, this) : turn(D, a.ball.center, a.def.view[0], a.def.view[1]); }
   draw(a, t, shift, y0, y1) {
     this.build(a); const { R, cam, w, h } = this, k = sample(a.keys, t, this.buf), on = a.shot.on && this.journey ? a.shot.on(t) : 0;
     let o = on; if (a.id === 'clapper' && this.clap && !on) o = this.clap;
@@ -105,17 +108,18 @@ class Stage {
     const d = cam.position.distanceTo(tg); cam.translateX(this.mx * d * 0.16); cam.translateY(-this.my * d * 0.1); cam.lookAt(tg);
     /* judul dan ruangnya: model digeser menjauh dari tulisan */
     let dx = 0, dy = 0;
-    if (a.cap) { const c = a.shot.cap(t); if (a.beside) dx = c * w * 0.18; else dy = c * h * 0.075; const o = ss(0.6, 1, c); a.cap.style.opacity = o; a.cap.style.visibility = o < 0.02 ? 'hidden' : 'visible'; a.cap.style.transform = `translateY(${(1 - c) * 28 - shift}px)`; }
-    cam.aspect = w / h; cam.near = Math.min(0.4, Math.max(0.03, d * 0.05)); cam.setViewOffset(w, h, -dx, shift - dy + (a.id === 'logo' && this.lift ? this.lift * (1 - ss(0.03, 0.4, t)) - 26 * ss(0.03, 0.4, t) * Math.min(1, d) : -(this.journey ? 26 : 0) * Math.min(1, d)), w, h);
+    if (a.cap) { const c = a.shot.cap(t); if (a.beside) dx = c * w * 0.18; else dy = c * h * (this.mini ? 0.1 : 0.075); const o = ss(0.6, 1, c); a.cap.style.opacity = o; a.cap.style.visibility = o < 0.02 ? 'hidden' : 'visible'; a.cap.style.transform = `translateY(${(1 - c) * 28 - shift}px)`; }
+    cam.aspect = w / h; cam.near = Math.min(0.4, Math.max(0.03, d * 0.05)); cam.setViewOffset(w, h, -dx, shift - dy + (a.id === 'logo' && this.lift ? this.lift * (1 - ss(0.03, 0.4, t)) - 26 * ss(0.03, 0.4, t) * Math.min(1, d) : -this.up * Math.min(1, d)), w, h);
     if (this.journey) { R.setScissorTest(true); R.setScissor(0, h - y1, w, y1 - y0); R.setClearColor(a.ground, 1); } else R.setClearColor(0, 0);
     R.setViewport(0, 0, w, h); R.clear(); R.render(a.scene, cam);
   }
   loop(now) {
     if (!this.vis) return; requestAnimationFrame(n => this.loop(n));
     const dt = Math.min(0.05, (now - this.last) / 1000); this.last = now; this.time += dt;
-    const box = this.el.getBoundingClientRect(), goal = this.journey ? Math.min(this.total - 1e-4, Math.max(0, -box.top / this.h)) : clamp((innerHeight - box.top) / (innerHeight + box.height));
+    const box = this.el.getBoundingClientRect(), goal = this.journey ? Math.min(this.total - 1e-4, Math.max(0, (this.mini ? this.pin.getBoundingClientRect().top - box.top : -box.top) / this.step)) : clamp((innerHeight - box.top) / (innerHeight + box.height));
     this.pos = this.pos < 0 || reduce ? goal : this.pos + (goal - this.pos) * (1 - Math.exp(-dt * 9));
     this.mx += (this.tx - this.mx) * 0.06; this.my += (this.ty - this.my) * 0.06; if (this.clap) { this.clap += dt * 1.2; if (this.clap >= 1) this.clap = 0; }
+    if (this.bar) this.bar.style.transform = `scaleX(${this.pos / this.total})`;
     const h = this.h, p = this.pos; for (const x of this.acts) if (x.cap) x.cap.style.visibility = 'hidden'; if (!this.journey) return this.draw(this.acts[0], p, 0, 0, h);
     if (this.intro) { const o = 1 - ss(0.04, 0.3, p); this.intro.style.opacity = o; this.intro.style.visibility = o < 0.02 ? 'hidden' : ''; }
     const a = this.acts.find(q => p < q.e), n = this.acts[a.i + 1], q = a.slide ? clamp(p - (a.e - 1)) : 0, cut = Math.round(h * (1 - q)); this.now = q > 0.5 ? n : a;

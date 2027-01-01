@@ -9,10 +9,10 @@ Website company profile **Rove Creative**, production house & studio kreatif di 
 
 | Halaman | Alamat | Isi |
 |---|---|---|
-| Beranda | https://rovecreative.id | Filosofi *Capture. Create. Empower.*, *Create Your Story Now.*, pintu masuk ke Production dan Academy, klien, FAQ, brief WhatsApp |
+| Beranda | https://rovecreative.id | *Create Your Story Now.*, pintu masuk ke Production dan Academy, klien, FAQ, brief WhatsApp |
 | Production | https://rovecreative.id/production | Paket Standard (kamera dan gimbal) dan Premium (tambah drone), termasuk editing, cara kerja sama |
 | Academy | https://rovecreative.id/academy | Webinar, buku digital, dan komunitas |
-| About Us | https://rovecreative.id/about | Cerita, tim, dan foto kegiatan Rove Creative |
+| About Us | https://rovecreative.id/about | Cerita, tim, foto kegiatan, dan animasi 3D *Capture. Create. Empower.* |
 
 Detail paket dan program hanya tampil di halamannya masing-masing.
 

@@ -148,8 +148,8 @@ Podcast 4 episode untuk YouTube.
 
 Teks yang jarang berubah ada di file halamannya masing-masing:
 
-- Beranda (layar pembuka): `index.html`
-- About Us: `about.html`
+- Beranda: `index.html`
+- About Us (termasuk layar kecil 3D): `about.html`
 - Production (judul halaman, cara kerja sama): `production.html`
 - Academy (judul halaman): `academy.html`
 

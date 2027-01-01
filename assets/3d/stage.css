@@ -28,3 +28,16 @@
 .phero-pic.m3d{background:var(--y)}.phero-pic.m3d::before,.phero-pic.m3d::after{display:none}
 .no3d .phero-in{grid-template-columns:minmax(0,1fr)}
 @media(max-width:960px){.close .m3d,.faq-side .m3d{height:300px}}
+/* layar kecil (About Us): perjalanan yang sama, digerakkan oleh scroll */
+#layar{padding-top:0}
+.journey.mini{margin:0 auto;height:auto;background:none;width:min(100%,820px)}
+.mini .tv{position:sticky;top:max(85px,calc((100vh + 73px - var(--tv,480px))/2));padding:10px 10px 0;border-radius:26px;background:#26262A;box-shadow:0 24px 60px -24px rgba(0,0,0,.45)}
+@supports(height:100svh){.mini .tv{top:max(85px,calc((100svh + 73px - var(--tv,480px))/2))}}
+.journey.mini .view{position:relative;top:auto;height:auto;aspect-ratio:16/9;border-radius:17px;background:#0B0B0C;container-type:size}
+.mini .prog{height:4px;margin:13px 12px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}
+.mini .prog i{display:block;height:100%;background:var(--y);transform:scaleX(0);transform-origin:0 50%}
+.mini .prog{margin-bottom:0}.mini .tv::after{content:"";display:block;height:13px}
+.mini .cap{left:6cqw;top:8cqh;font-size:12cqw}
+.mini .cap.side{left:5cqw;top:50%;font-size:8.6cqw}
+@media(max-width:600px){.journey.mini .view{aspect-ratio:4/5}.mini .cap:not(.side){top:6cqh;font-size:18cqw}}
+.no3d #layar{display:none}
