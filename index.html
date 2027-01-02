@@ -26,50 +26,127 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v=202701020305">
 <link rel="stylesheet" href="assets/3d/stage.css?v=202701020225">
+<link rel="stylesheet" href="assets/beranda.css?v=202701021905">
 </head>
-<body data-page="Beranda">
+<body class="hm" data-page="Beranda">
 
 <nav class="nav" aria-label="Navigasi utama">
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="Rove Creative, ke beranda"><img src="assets/logo.png" alt="Rove Creative" width="961" height="484"></a>
     <div class="links" id="links">
-      <a href="production.html">Production</a>
-      <a href="academy.html">Academy</a>
-      <a href="production.html#video">Portofolio</a>
-      <a href="about.html">About Us</a>
+      <a href="#layanan">Production</a>
+      <a href="#academy">Academy</a>
+      <a href="#karya">Portofolio</a>
+      <a href="#about">About Us</a>
       <a href="#faq">FAQ</a>
+      <a class="go" href="#kontak">Mulai proyek</a>
     </div>
     <button class="menu" id="menu" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<header class="gate" id="top">
+<header class="h0" id="top">
   <div class="wrap">
-    <h1 class="sr">Rove Creative</h1>
-    <button class="reel" id="reelBtn" type="button" hidden><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-play"/></svg></i>Tonton showreel</button>
-    <div class="quick">
-      <a class="q" href="production.html"><b>Production</b><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
-      <a class="q" href="academy.html"><b>Academy</b><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
+    <div>
+      <p class="bdg"><b>Studio kreatif</b>Jakarta</p>
+      <h1 class="d1">Rumah bagi <em>ide-ide kreatif</em><small>Production dan Academy</small></h1>
+      <hr>
+      <p class="say">Kami bikin <b>video event, company profile, dan documentary</b>, lalu bantu kamu belajar <b>jadi kreator berpengaruh</b>.</p>
+      <div class="acts"><a class="btn btn-y" href="#kontak">Mulai proyek<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn-o" href="#karya">Lihat karya</a></div>
+    </div>
+    <div class="crew">
+      <span class="sun"></span>
+      <img src="assets/beranda/tim.webp" width="1240" height="661" alt="Tim Rove Creative berpose sambil memegang clapper dan kamera" fetchpriority="high">
     </div>
   </div>
 </header>
 
 <main>
-<section class="clients light" id="klien" hidden>
-  <div class="wrap"><h2>Our Client</h2><ul id="clientList"></ul><a class="btn btn-k" href="production.html#video">Karya Kami</a></div>
+<section class="sec vsl" aria-label="Video karya Rove">
+  <p><b>Klik tombol play</b> untuk lihat salah satu karya kami</p>
+  <div class="scr" id="scr"></div>
 </section>
 
-<section class="band light" id="testimoni" hidden>
+<section class="sec">
   <div class="wrap">
-    <h2>Kata klien kami</h2>
-    <div class="quotes" id="quotes"></div>
+    <div class="top2"><h2>Yang kami <em>kerjakan</em></h2></div>
+    <div class="tri"><article class="tc3"><img src="assets/beranda/kamera.webp" alt="" loading="lazy"><div><h3 class="an">Capture</h3><p>Syuting event, company profile, dan documentary.</p></div></article><article class="tc3"><img src="assets/beranda/meja.webp" alt="" loading="lazy"><div><h3 class="an">Create</h3><p>Editing video dan reels sampai siap tayang.</p></div></article><article class="tc3"><img src="assets/beranda/studio.webp" alt="" loading="lazy"><div><h3 class="an">Empower</h3><p>Belajar bikin konten lewat webinar, buku digital, dan komunitas.</p></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="karya">
+  <div class="wrap">
+    <div class="top2"><h2>Karya <em>kami</em></h2><p>Geser untuk melihat yang lain, lalu klik untuk memutar.</p></div>
+    <div class="rail" id="rail" tabindex="0" role="group" aria-label="Video karya Rove"></div>
+    <div class="ctl"><div><button class="ar l" id="kiri" type="button" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-arrow"/></svg></button><button class="ar" id="kanan" type="button" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></div>
+  </div>
+</section>
+
+<section class="sec" id="klien" hidden>
+  <div class="wrap"><div class="top2"><h2>Our <em>client</em></h2></div><ul class="kl" id="clientList"></ul></div>
+</section>
+
+<section class="sec" id="layanan">
+  <div class="wrap">
+    <div class="top2"><h2>Jelajahi <em>layanan</em></h2><p>Pilih jenis video untuk melihat isi dan harganya.</p></div>
+    <div class="exp"><div class="ex-v" id="exV" role="tabpanel" aria-live="polite"></div><div class="ex-l" id="exL" role="tablist" aria-label="Jenis layanan"></div></div>
+  </div>
+</section>
+
+<section class="sec join">
+  <div class="wrap pan">
+    <div><h2>Paket syuting <em>sudah termasuk</em></h2><a class="btn btn-y" href="#harga">Lihat harga</a></div>
+    <ul class="ok"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg>Peralatan syuting lengkap</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg>Editing sampai video jadi</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg>Video high quality</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg>Revisi 2x untuk Standard dan 4x untuk Premium</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.5L19 7.5"/></svg>Jadwal syuting dan tanggal penyerahan disepakati di awal</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="academy">
+  <div class="wrap">
+    <div class="top2"><h2>Belajar bareng <em>Rove Academy</em></h2><p>Untuk kamu yang ingin bikin konten sendiri.</p></div>
+    <div class="zig" id="zig"></div>
+    <div class="say2" id="say2" hidden>
+      <div class="say2-h"><h3 class="an">Kata peserta webinar</h3><button class="ar" id="jeda" type="button" aria-pressed="false" aria-label="Hentikan gerakan"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="p1" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button></div>
+      <div class="mq" id="mq"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="top2"><h2>Production <em>atau Academy?</em></h2></div>
+    <div class="duo">
+      <article class="du"><h3 class="an">Pilih Production kalau kamu</h3><ul><li>Punya acara yang perlu diliput</li><li>Butuh video untuk memperkenalkan usahamu</li><li>Punya cerita yang ingin dijadikan documentary</li><li>Punya footage, tapi tidak sempat mengeditnya</li></ul><a class="btn btn-y" href="#harga">Lihat paketnya</a></article>
+      <article class="du w"><h3 class="an">Pilih Academy kalau kamu</h3><ul><li>Ingin bikin konten sendiri</li><li>Baru mulai dan bingung harus dari mana</li><li>Sering kehabisan ide konten</li><li>Ingin belajar bareng kreator lain</li></ul><a class="btn btn-k" href="#academy">Lihat Academy</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="harga">
+  <div class="wrap">
+    <div class="top2"><h2>Pilih <em>paketmu</em></h2></div>
+    <div class="prc" id="prc"></div>
+    <p class="fine" id="prcN"></p>
+  </div>
+</section>
+
+<section class="sec" id="testimoni" hidden>
+  <div class="wrap"><h2>Kata <em>klien kami</em></h2><div class="quotes" id="quotes"></div></div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="top2"><h2>Founder <em>Rove Creative</em></h2></div>
+    <div class="fnd">
+      <figure><img src="assets/beranda/roychins.webp" width="900" height="990" alt="Roychins, CEO Rove Creative" loading="lazy"><figcaption><b class="an">Roychins</b>CEO</figcaption></figure>
+      <figure><img src="assets/beranda/athaza.webp" width="900" height="990" alt="Athaza, COO Rove Creative" loading="lazy"><figcaption><b class="an">Athaza</b>COO</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section class="band yellow" id="kontak" data-hide-fab>
   <div class="wrap close">
     <div>
-      <h2>Create Your Story <span class="it">Now.</span></h2>
+      <h2>Create your story <em>now.</em></h2>
       <div class="m3d" data-model="kursi" role="img" aria-label="Model 3D kursi sutradara"></div>
     </div>
     <form class="brief" id="brief" novalidate>
@@ -116,17 +193,40 @@
   </div>
 </section>
 
-<section class="band light" id="faq">
+<section class="sec" id="faq" style="border-top:0">
   <div class="wrap faq">
     <div class="faq-side">
-      <h2>Pertanyaan yang sering ditanyakan</h2>
-      <a class="btn btn-k" href="https://wa.me/6285111356135" data-wa="Halo Rove Creative! Saya punya pertanyaan:"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Tanya lewat WhatsApp</a>
-      <div class="m3d" data-model="boom" role="img" aria-label="Model 3D boom mic"></div>
+      <h2>Yang sering <em>ditanyakan</em></h2>
+      <a class="btn btn-y" href="https://wa.me/6285111356135" data-wa="Halo Rove Creative! Saya punya pertanyaan:"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Tanya lewat WhatsApp</a>
     </div>
     <div class="qa" id="qa"></div>
   </div>
 </section>
 </main>
+
+<dialog class="order" id="order" aria-labelledby="oTitle">
+  <div class="o-in">
+    <button class="o-x" id="oClose" type="button" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <form id="oForm" method="dialog" novalidate>
+      <h3 id="oTitle">Pesan <span id="oProd">produk</span></h3>
+      <p class="o-sub">Isi data singkat supaya tim kami bisa memproses pesananmu. Konfirmasinya kami kirim ke email kamu.</p>
+      <label for="oNama">Nama</label>
+      <input id="oNama" name="nama" autocomplete="name" required maxlength="80">
+      <label for="oWa">Nomor WhatsApp</label>
+      <input id="oWa" name="wa" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25" placeholder="08xx-xxxx-xxxx">
+      <label for="oEmail">Email</label>
+      <input id="oEmail" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="nama@email.com">
+      <input class="o-hp" id="oWeb" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="o-err" id="oErr" hidden>Isi nama, nomor WhatsApp, dan email yang aktif dulu, ya.</p>
+      <button class="btn btn-y" type="submit" id="oGo">Lanjut</button>
+      <p class="o-note">Data ini hanya dipakai Rove Creative untuk memproses dan menindaklanjuti pesananmu.</p>
+    </form>
+    <div id="oDone" hidden>
+      <h3>Terima kasih!</h3>
+      <p class="o-sub">Konfirmasi sudah kami kirim ke email kamu (cek juga folder Spam/Promosi). Halaman berikutnya sudah dibuka di tab baru. Kalau tidak muncul, chat kami lewat <a href="https://wa.me/6285111356135" data-wa>WhatsApp</a>.</p>
+    </div>
+  </div>
+</dialog>
 
 <footer class="foot">
   <div class="wrap fgrid">
@@ -136,11 +236,11 @@
     </div>
     <div>
       <h4>Jelajahi</h4>
-      <ul><li><a href="#top">Beranda</a></li><li><a href="production.html#video">Portofolio</a></li><li><a href="about.html">About Us</a></li><li><a href="#kontak">Kirim brief</a></li><li><a href="#faq">FAQ</a></li></ul>
+      <ul><li><a href="#top">Beranda</a></li><li><a href="#karya">Portofolio</a></li><li><a href="#about">About Us</a></li><li><a href="#kontak">Kirim brief</a></li><li><a href="#faq">FAQ</a></li></ul>
     </div>
     <div>
       <h4>Produk</h4>
-      <ul><li><a href="production.html">Production</a></li><li><a href="production.html#paket">Paket Standard &amp; Premium</a></li><li><a href="academy.html">Academy</a></li><li><a href="academy.html#program">Webinar, buku digital &amp; community</a></li></ul>
+      <ul><li><a href="#layanan">Production</a></li><li><a href="#harga">Paket dan harga</a></li><li><a href="#academy">Academy</a></li></ul>
     </div>
     <div>
       <h4>Kontak</h4>
@@ -152,7 +252,7 @@
       <div class="soc" data-soc="icon"></div>
     </div>
   </div>
-  <div class="legal"><span>© 2026 Rove Creative</span><a href="#top">Kembali ke atas</a></div>
+  <div class="legal"><span>© 2027 Rove Creative</span><a href="#top">Kembali ke atas</a></div>
 </footer>
 
 <a class="fab" id="fab" href="https://wa.me/6285111356135" data-wa aria-label="Chat Rove Creative di WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><span>Chat kami</span></a>
@@ -179,7 +279,8 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
-<script src="konten.js?v=202701020305"></script>
+<script src="konten.js?v=202701021905"></script>
+<script src="assets/beranda.js?v=202701021905"></script>
 <script src="assets/site.js?v=202701020305"></script>
 <script type="module" src="assets/3d/stage.js?v=202701020240"></script>
 <!-- Cloudflare Web Analytics (hanya dihitung di rovecreative.id) -->

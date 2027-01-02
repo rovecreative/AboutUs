@@ -3,8 +3,7 @@
    ---------------------------------------------------------------------
    Semua isi yang sering berubah ada di file ini: nomor WhatsApp, link
    media sosial, video portofolio, paket Production, program Academy,
-   klien, testimoni, dan FAQ. Dipakai oleh ketiga halaman:
-   Beranda (index.html), Production (production.html), Academy (academy.html).
+   klien, testimoni, dan FAQ. Dipakai oleh website satu halaman (index.html).
 
    Ubah teks di antara tanda kutip "..." lalu klik "Commit changes".
    Website otomatis diperbarui sekitar 1–2 menit kemudian.
@@ -81,7 +80,7 @@ window.ROVE = {
     // { judul: "Webinar AI untuk konten", video: "https://youtu.be/XXXXXXXXXXX", gambar: "", deskripsi: "" },
   ],
 
-  /* 5. PAKET PRODUCTION (halaman Production) --------------------------- */
+  /* 5. PAKET PRODUCTION (bagian Production) --------------------------- */
   // sorot: true  → paket tampil menonjol (kartu hitam).
   // tarif        → harga per jenis video. Kalau kosong, dipakai isian harga.
   // bayar        → link pembayaran Midtrans (Payment Link). Kosong = tombol membuka WhatsApp.
@@ -129,7 +128,7 @@ window.ROVE = {
   ],
   catatanPaket: "Jumlah hari syuting disepakati di awal. Belum termasuk transport dan penginapan luar Jakarta, sewa lokasi, talent, dan voice over.",
 
-  // Paket editing reels (halaman Production). sorot: true = terpilih lebih dulu.
+  // Paket editing reels (bagian Production). sorot: true = terpilih lebih dulu.
   editingReels: [
     { nama: "1 video", harga: "Rp99.000", per: "", hemat: "", bayar: "", sorot: true },
     { nama: "10 video", harga: "Rp890.000", per: "", hemat: "", bayar: "", sorot: false },
@@ -137,13 +136,13 @@ window.ROVE = {
   ],
   catatanReels: "Untuk video sampai 60 detik dari footage kamu. Sudah termasuk subtitle, musik, dan 1x revisi per video.",
 
-  /* 6. CONTOH SEBELUM & SESUDAH EDITING (halaman Production, opsional) - */
+  /* 6. CONTOH SEBELUM & SESUDAH EDITING (tidak dipakai di versi satu halaman) - */
   // Dua gambar dari frame yang sama: sebelum dan sesudah diedit.
   // Kalau keduanya diisi, muncul slider "geser untuk membandingkan".
   gradingSebelum: "",
   gradingSesudah: "",
 
-  /* 7. PROGRAM ACADEMY (halaman Academy) ------------------------------- */
+  /* 7. PROGRAM ACADEMY (bagian Academy) ------------------------------- */
   // Item pertama tampil sebagai kartu kuning kalau tidak punya gambar.
   // link   : halaman pendaftaran/pembelian atau link pembayaran Midtrans. Kosong = WhatsApp.
   // langsung : true = tombol langsung membuka link tanpa formulir pemesanan.
@@ -194,6 +193,27 @@ window.ROVE = {
   ],
   testimoni: [
     // { kutipan: "Tulis ucapan klien di sini.", nama: "Nama Klien", peran: "Jabatan, Perusahaan" },
+  ],
+
+  // Ucapan peserta webinar (berjalan ke samping di bagian Rove Academy).
+  testimoniWebinar: [
+    "Webinar ini bagus sekali untuk orang-orang yang ingin mulai jadi konten kreator. Penjelasan sistematis, narasumber dan host juga ramah dan terbuka, gaya pembawaan materinya sangat interaktif. 2 jam beneran nggak kerasa.",
+    "Pematerinya luar biasa dan sangat keren.",
+    "Menambah motivasi untuk bisa/mau belajar dan mencoba “ngonten”.",
+    "Menurutku yang bagus dari webinar hari ini cara penyampaian/cara ngomong kakak sih, soalnya apa yang tadi dijelaskan itu langsung nyambung dan cara bicaranya mudah dipahami, jadi ngebuat kita nggak bosen. Sekian dari saya, terima kasih.",
+    "Materi yang disampaikan sangat menarik dan bermanfaat.",
+    "Secara keseluruhan sudah baik dalam hal materi dan penyampaiannya.",
+    "Bagus menurutku, soalnya sabar untuk menjawab seluruh pertanyaan peserta. Berdaginggg banget. Semoga ke depannya lebih seruuu.",
+    "Menambah wawasan cara menjadi content creator yang terarah.",
+    "Sangat bagus dan bermanfaat untuk setiap orang yang ingin memulai mengonten dari awal.",
+    "Webinarnya sangat seru dan menarik, dimulai dari penyampaian materi, isi webinar sangat bermanfaat, dan sebagai pemateri Kak Roychins menyampaikan dan menjawab semua pertanyaan peserta dengan sangat jelas. Semoga bisa bertemu lagi di webinar selanjutnya.",
+    "Sangat membantu dan menginspirasi, sehingga banyak ilmu yang bisa diambil.",
+    "Dari segi menjawab semua pertanyaan komentator, materi yang dijelaskan baik dan lugas.",
+    "Ilmu dan wawasan baru: mendapatkan materi langsung dari pembicara ahlinya.",
+    "Materinya bagus buat saya yang mau mengawali konten, apalagi waktu materi kalender konten biar konsisten dan sistem target juga, biar semangat ngonten dan rajin.",
+    "Memberikan berbagai cara untuk bikin konten dan tidak monoton, jadi ikuti algoritma.",
+    "Webinar ini sangat bermanfaat untuk saya, dan terima kasih untuk Kak Roychins.",
+    "Menurut saya webinar ini sudah bagus, tapi lebih bagus lagi kalau sering diadakan webinar seperti ini, misal 2 bulan sekali.",
   ],
 
   /* 9. FAQ (Beranda) ---------------------------------------------------- */

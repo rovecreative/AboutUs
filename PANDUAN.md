@@ -1,12 +1,20 @@
 # Panduan mengisi website Rove Creative
 
-Semua isi yang sering berubah (nomor WhatsApp, video portofolio, paket Production, program Academy, klien, testimoni, FAQ) ada di satu file: **`konten.js`**. File ini dipakai oleh ketiga halaman website, jadi kamu tidak perlu menyentuh kode.
+Semua isi yang sering berubah (nomor WhatsApp, video portofolio, paket Production, program Academy, klien, testimoni, FAQ) ada di satu file: **`konten.js`**. Website ini satu halaman saja, jadi kamu tidak perlu menyentuh kode.
 
-| Halaman | Alamat | File |
-|---|---|---|
-| Beranda | https://rovecreative.id | `index.html` |
-| Production | https://rovecreative.id/production | `production.html` |
-| Academy | https://rovecreative.id/academy | `academy.html` |
+| Bagian di menu | Alamat langsung |
+|---|---|
+| Production | https://rovecreative.id/#layanan (harga: `/#harga`) |
+| Academy | https://rovecreative.id/#academy |
+| Portofolio | https://rovecreative.id/#karya |
+| About Us (founder) | https://rovecreative.id/#about |
+| FAQ | https://rovecreative.id/#faq |
+
+Alamat lama `/production`, `/academy`, dan `/about` otomatis diarahkan ke bagian yang sesuai. Jangan hapus `production.html`, `academy.html`, dan `about.html`, supaya tautan yang sudah tersebar tetap jalan.
+
+Ucapan peserta webinar ada di `testimoniWebinar` di `konten.js`: satu kalimat per baris, diapit tanda kutip.
+
+> Catatan: di panduan ini, sebutan "halaman Production", "halaman Academy", dan "halaman About Us" sekarang berarti bagian dengan nama itu di halaman utama. Isian `fotoAbout`, `angka`, `gradingSebelum`/`gradingSesudah`, dan `videoAcademy` tidak ditampilkan lagi di versi satu halaman.
 
 ---
 
@@ -146,14 +154,12 @@ Podcast 4 episode untuk YouTube.
 
 ## 8. Mengubah teks lain
 
-Teks yang jarang berubah ada di file halamannya masing-masing:
+Teks yang jarang berubah ada di file ini:
 
-- Beranda: `index.html`
-- About Us (termasuk layar kecil 3D): `about.html`
-- Production (judul halaman, cara kerja sama): `production.html`
-- Academy (judul halaman): `academy.html`
+- Judul, menu, kalimat pembuka, nama founder: `index.html`
+- Keterangan singkat tiap layanan (Event, Company Profile, dst.): `assets/beranda.js`
 
-Buka filenya di GitHub, tekan **Ctrl+F** untuk mencari kalimatnya, ubah, lalu **Commit changes**. Desain (warna, ukuran huruf) ada di `assets/site.css`, sebaiknya tidak diubah kalau tidak perlu.
+Buka filenya di GitHub, tekan **Ctrl+F** untuk mencari kalimatnya, ubah, lalu **Commit changes**. Desain (warna, ukuran huruf) ada di `assets/beranda.css` dan `assets/site.css`, sebaiknya tidak diubah kalau tidak perlu.
 
 ---
 
@@ -207,7 +213,7 @@ Statistik pengunjung memakai **Cloudflare Web Analytics** (gratis, tanpa cookie)
 
 Yang terlihat: jumlah kunjungan dan halaman dilihat, halaman paling populer, asal pengunjung (*Referer*: Instagram, TikTok, Google, dll), negara, dan perangkat.
 
-Kode penghitungnya ada di bagian bawah `index.html`, `production.html`, dan `academy.html` (komentar "Cloudflare Web Analytics"), dan hanya menghitung kunjungan di rovecreative.id. Jangan dihapus.
+Kode penghitungnya ada di bagian bawah `index.html` (komentar "Cloudflare Web Analytics"), dan hanya menghitung kunjungan di rovecreative.id. Jangan dihapus.
 
 ---
 
