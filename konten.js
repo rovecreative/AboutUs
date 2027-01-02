@@ -190,6 +190,7 @@ window.ROVE = {
     { nama: "Universitas Terbuka", logo: "assets/klien/universitas-terbuka.png" },
     { nama: "The Conversation", logo: "assets/klien/the-conversation.png" },
     { nama: "Universitas Multimedia Nusantara (UMN)", logo: "assets/klien/umn.png" },
+    { nama: "Kaniki Action Partner", logo: "assets/klien/kaniki.png" },
   ],
   testimoni: [
     // { kutipan: "Tulis ucapan klien di sini.", nama: "Nama Klien", peran: "Jabatan, Perusahaan" },
